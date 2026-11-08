@@ -81,6 +81,18 @@
     });
   });
   const role = document.getElementById('changingRole');
+  const worldTime = document.getElementById('earthWorldTime');
+  if (worldTime) {
+    const clockFormat = new Intl.DateTimeFormat('en-US', {timeZone:'America/Los_Angeles',hour:'2-digit',minute:'2-digit',hour12:false,timeZoneName:'short'});
+    const updateWorldTime = () => {
+      const now = new Date();
+      worldTime.dateTime = now.toISOString();
+      worldTime.textContent = clockFormat.format(now);
+    };
+    updateWorldTime();
+    setInterval(() => { if (!document.hidden) updateWorldTime(); }, 30000);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) updateWorldTime(); });
+  }
   const requestedCategory = new URLSearchParams(location.search).get('category');
   const initialCategory = Object.hasOwn(copy, requestedCategory || '') ? requestedCategory : 'game';
   if (section) {

@@ -4,15 +4,17 @@
   const main = document.getElementById('caseStudy');
   if (!main) return;
   document.body.classList.add('doorcom-case');
-  const screenshot = (file, alt, title, caption) => `<figure class="dc-evidence"><a href="resources/projects/doorcom/${file}.webp" target="_blank" rel="noopener" aria-label="Open ${title.toLowerCase()} screenshot at full size"><img src="resources/projects/doorcom/${file}.webp" alt="${alt}" width="1280" height="720" loading="lazy" decoding="async"></a><figcaption><strong>${title}</strong><span>${caption}</span></figcaption></figure>`;
-  document.querySelector('meta[name="description"]').content = 'Doorcom — a collaborative Unity prototype exploring social media through portal-connected rooms, spatial puzzles, and two endings. Game concept and level design by Chunyu Ji.';
+  const imageHeights = { 'current-menu':718, 'current-hub':719, 'current-animals':721, 'current-recipe':721, 'current-captcha':725, 'current-fall':720 };
+  const screenshot = (file, alt, title, caption) => `<figure class="dc-evidence"><a href="resources/projects/doorcom/${file}.webp" target="_blank" rel="noopener" aria-label="Open ${title.toLowerCase()} screenshot at full size"><img src="resources/projects/doorcom/${file}.webp" alt="${alt}" width="1280" height="${imageHeights[file] || 720}" loading="lazy" decoding="async"></a><figcaption><strong>${title}</strong><span>${caption}</span></figcaption></figure>`;
+  document.querySelector('meta[name="description"]').content = 'Just one more door. Doorcom is a surreal first-person puzzle game inspired by the pull of an endless feed, where small discoveries turn curiosity into momentum.';
   main.innerHTML = `
     <header class="dc-intro" id="overview">
       <p class="dc-kicker">GAME DESIGN / COLLABORATIVE PROTOTYPE / 2026</p>
       <h1 id="title">Doorcom</h1>
-      <p class="dc-tagline">One more door. One more scroll.</p>
-      <p class="dc-lede">A surreal first-person exploration prototype that turns a social media feed into a place. Step through a door, explore a room, and solve its puzzle—until the choice becomes whether to keep going at all.</p>
+      <p class="dc-tagline">Just one more door.</p>
+      <p class="dc-lede">A surreal first-person puzzle game that turns an endless feed into rooms to explore, puzzles to solve, and one more door to open.</p>
       <p class="dc-status"><span aria-hidden="true">●</span> In development</p>
+      <p class="dc-play"><a class="back" href="https://clarieji.itch.io/doorcom" target="_blank" rel="noopener noreferrer">Play on itch.io ↗</a></p>
     </header>
     <dl class="dc-facts" aria-label="Project facts">
       <div><dt>My role</dt><dd>Game Concept &amp; Level Designer<br>Unity Developer</dd></div>
@@ -24,19 +26,26 @@
       <strong>My contribution</strong>
       <ul><li>Overall game concept and level design.</li><li>Portal design and material programming.</li><li>Code for two stages and the game menu.</li></ul>
     </div>
-    <nav class="dc-nav" aria-label="On this project page"><a href="#doorcom-loop">Gameplay</a><a href="#doorcom-stages">Level design</a><a href="#doorcom-endings">Ending</a><a href="#reflection">Reflection</a><a href="#doorcom-demo">Watch gameplay ↗</a></nav>
+    <nav class="dc-nav" aria-label="On this project page"><a href="#doorcom-about">About the game</a><a href="#doorcom-loop">Gameplay</a><a href="#doorcom-stages">Level design</a><a href="#doorcom-endings">Ending</a><a href="#reflection">Reflection</a><a href="#doorcom-demo">Watch gameplay ↗</a></nav>
     <figure class="dc-demo" id="doorcom-demo">
-      <iframe src="https://www.youtube-nocookie.com/embed/L7IZA6z1K0A" title="Doorcom — gameplay demo" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
-      <figcaption>Doorcom · Gameplay demo · <a href="https://youtu.be/L7IZA6z1K0A" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></figcaption>
+      <iframe src="https://www.youtube-nocookie.com/embed/_B7o-G5e18o" title="Doorcom — gameplay demo" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <figcaption>Doorcom · Gameplay demo · <a href="https://youtu.be/_B7o-G5e18o" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></figcaption>
     </figure>
+    <section class="dc-section" id="doorcom-about" aria-labelledby="dcAboutTitle">
+      <p class="dc-kicker">ABOUT THE GAME</p>
+      <div class="dc-split"><h2 id="dcAboutTitle">Just one more door.</h2><div class="dc-prose">
+        <p>Follow the sounds of cats and dogs, piece together a recipe, catch a rhythm, and rebuild a heart. <strong>Doorcom</strong> is a surreal first-person puzzle game where each discovery invites you through another door. Every puzzle brings you back to a familiar room—but the space is changing, and more doors are appearing.</p>
+        <p>Inspired by the pull of an endless feed, Doorcom turns everyday distractions into rooms you can step inside. Listen, experiment, and enjoy the satisfaction of figuring things out. With each small discovery, curiosity builds into momentum. There is always one more door to open.</p>
+      </div></div>
+    </section>
     <section class="dc-section" id="doorcom-loop" aria-labelledby="dcLoopTitle">
       <p class="dc-kicker">CORE GAMEPLAY</p>
       <h2 id="dcLoopTitle">Explore. Respond. Return.</h2>
       <ol class="dc-loop" aria-label="Core gameplay loop"><li><span>01</span><strong>Enter</strong><p>Cross the portal.</p></li><li><span>02</span><strong>Explore</strong><p>Read the room's clues.</p></li><li><span>03</span><strong>Respond</strong><p>Act on what you found.</p></li><li><span>04</span><strong>Return</strong><p>The hub has changed.</p></li></ol>
       <p class="dc-section-lede">The portal connects a persistent hub to a sequence of themed rooms. Explore each room, then return to use its clues in a puzzle. Moving between spaces turns browsing a feed into a physical action.</p>
       <div class="dc-evidence-grid">
-        ${screenshot('gameplay-portal', 'The animal room is visible through the doorway, with the yellow hub wall still at the edge of the view', 'Cross the threshold', 'The door frames a different room while keeping the connection to the hub visible.')}
-        ${screenshot('gameplay-changing-hub', 'Doors stand against a collage of browser windows beside the yellow hub wall and data rain', 'Return to a changing space', 'Browser imagery, extra doors, and data rain bring the digital feed into the surroundings.')}
+        ${screenshot('current-menu', 'Doorcom main menu with Start Game, Chapters, Settings, and Quit Game beside a room full of floating doors', 'Before the first door', 'The menu introduces the recurring door motif before the player enters the puzzle sequence.')}
+        ${screenshot('current-hub', 'Doors of different sizes float against yellow walls covered in falling data', 'Return to a changing space', 'Extra doors and data rain make the growing feed visible in the hub.')}
       </div>
     </section>
     <section class="dc-section" id="doorcom-stages" aria-labelledby="dcStagesTitle">
@@ -55,8 +64,8 @@
         <li><span>05</span><div><h3>#InOrOut</h3><p>A ladder and a door offer two different ways to end the journey.</p></div><small>CONTINUE / DISCONNECT</small></li>
       </ol>
       <div class="dc-evidence-grid">
-        ${screenshot('gameplay-animal-room', 'Cats and stylized dogs fill the first room, including a floating hot-dog-shaped dog', 'PawsAndWhiskers · Observe', 'A dense collection of cats and dogs turns an animal-themed feed into a room to inspect.')}
-        ${screenshot('gameplay-recipe-clues', 'Illustrated recipe cards lie among oversized vegetables in a blue refrigerator-like room', 'KitchenChronicles · Read', 'Recipe images provide visual clues among the oversized ingredients.')}
+        ${screenshot('current-animals', 'A white dog with red wheels stands among cats and floating animal figures', 'PawsAndWhiskers · Observe', 'Cats and playful dog forms turn an animal-themed feed into a room to inspect.')}
+        ${screenshot('current-recipe', 'An oversized broccoli, onion, potato, and banana float beside illustrated recipe cards in a blue room', 'KitchenChronicles · Read', 'Recipe images provide visual clues among the oversized ingredients.')}
       </div>
     </section>
     <section class="dc-section" id="doorcom-endings" aria-labelledby="dcEndingsTitle">
@@ -67,8 +76,8 @@
         <article><p class="dc-kicker">UP THE LADDER</p><h3>Leave the feed.</h3><ol class="dc-ending-steps"><li>Climb out into a seemingly endless fall.</li><li>The view brightens, then cuts to black with a phone screen-off sound.</li><li>Two seconds after the sound finishes, the application closes.</li></ol><p class="dc-ending-line">Closing the game represents putting the phone down.</p></article>
       </div>
       <div class="dc-evidence-grid">
-        ${screenshot('gameplay-captcha', 'An I am not a robot verification prompt appears inside the dark final room', 'Stay in the loop', 'The familiar verification prompt becomes the focus of repeated clicking.')}
-        ${screenshot('gameplay-fall', 'Repeated outlines of the falling space recede toward a bright white opening', 'Leave the feed', 'The falling space brightens before the screen-off ending.')}
+        ${screenshot('current-captcha', 'An I am not a robot verification prompt appears inside the dark final room', 'Stay in the loop', 'The familiar verification prompt becomes the focus of repeated clicking.')}
+        ${screenshot('current-fall', 'Repeated outlines of the falling space recede toward a bright white opening', 'Leave the feed', 'The falling space brightens before the screen-off ending.')}
       </div>
     </section>
     <section class="dc-section dc-reflection" id="reflection" aria-labelledby="dcReflectionTitle">

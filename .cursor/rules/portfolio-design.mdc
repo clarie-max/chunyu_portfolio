@@ -1,0 +1,15 @@
+---
+description: 全站作品集设计原则，适用于页面、样式、交互和项目展示的修改
+alwaysApply: true
+---
+
+# Portfolio design principles
+
+Before changing site layout, styling, navigation, interactions, or project presentation, read and follow `DESIGN_PRINCIPLES.md` at the project root.
+
+- Structured, not rigid: consistent grids and hierarchy; purposeful variation for featured work and different media.
+- Playful, not childish: playfulness through useful interaction and feedback; readable typography and restrained decoration.
+- Discoverable, not confusing: ordinary navigation reaches all important content; optional surprises never gate it.
+- Personal, not generic: use authentic prototypes, maps, mechanics, notes, and evidence; distinguish individual and team contributions.
+
+Apply these principles to the scope of the current task. Do not initiate an unrelated full-site redesign merely to enforce them. Preserve mobile, keyboard, and reduced-motion access. User instructions take precedence.

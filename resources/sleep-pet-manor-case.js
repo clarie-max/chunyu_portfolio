@@ -1,0 +1,42 @@
+/* Concept and interface evidence from supplied competition boards. */
+(() => {
+  if (new URLSearchParams(location.search).get('project') !== 'sleep-pet-manor') return;
+  const main = document.getElementById('caseStudy');
+  if (!main) return;
+  document.body.classList.add('sleep-case');
+  document.querySelector('.topbar .case-id').textContent = 'GAME SYSTEMS / UI & UX';
+  document.querySelector('meta[name="description"]').content = 'Sleep Pet Manor — a three-person mobile UI/UX concept connecting sleep goals with pet collection. Chunyu Ji originated the idea and led architecture and prototyping as producer.';
+  const assets = 'resources/projects/sleep-pet-manor';
+  const figure = (file, alt, width, height, caption) => `<figure class="sp-figure"><a href="${assets}/${file}.webp" target="_blank" rel="noopener" aria-label="Open ${alt.toLowerCase()} at full size"><img src="${assets}/${file}.webp" alt="${alt}" width="${width}" height="${height}" loading="lazy" decoding="async"></a><figcaption>${caption}</figcaption></figure>`;
+  main.innerHTML = `
+    <header class="sp-intro" id="overview"><p class="sp-eyebrow">THREE-PERSON PROJECT · MAR–APR 2025</p><h1 id="title">Sleep Pet Manor</h1><p class="sp-tagline">Build a routine.<br>Grow a little world.</p><p class="sp-lede">A mobile app concept that connects sleep goals with collecting animals in a shared manor. The design uses visible progress and social encouragement to give users a reason to return to a routine.</p></header>
+    <dl class="sp-facts" aria-label="Project facts"><div><dt>My role</dt><dd>Concept Originator · Producer<br>Architecture &amp; Prototyping</dd></div><div><dt>Team</dt><dd>Three-person collaboration</dd></div><div><dt>Format</dt><dd>Mobile UI/UX concept<br>Low- and high-fidelity designs</dd></div><div><dt>Competition</dt><dd>Lanqiao Cup entry</dd></div></dl>
+    <p class="sp-contribution"><strong>My contribution.</strong> I originated the idea and worked as the project's producer, designing the overall architecture and prototype. The interface concepts below present the team's work.</p>
+    <nav class="sp-contents" aria-label="On this project page"><a href="#core-loop">Core loop</a><a href="#progression">Progression</a><a href="#social-design">Social design</a><a href="#architecture">Architecture &amp; prototype</a><a href="#reflection">Reflection</a></nav>
+    ${figure('interface-overview','Sleep Pet Manor interface mockup montage',1400,1057,'Interface mockups from the submitted design boards · Concept presentation, not running-app captures.')}
+
+    <section class="sp-section" id="core-loop" aria-labelledby="spLoopTitle"><p class="sp-eyebrow">01 / CORE LOOP</p><h2 id="spLoopTitle">Make the next morning<br>something to look forward to.</h2><p class="sp-section-lede">The concept addresses the gap between wanting a regular schedule and continuing to use a phone late at night. Instead of showing only a timer, it connects reaching a goal to a change in the manor.</p>
+      <ol class="sp-loop"><li><h3>Set</h3><p>Choose a bedtime and wake-up goal.</p></li><li><h3>Begin</h3><p>Enter the nighttime sleep session.</p></li><li><h3>Collect</h3><p>Meet a sleep goal to adopt an animal.</p></li><li><h3>Return</h3><p>Visit the manor and review the log.</p></li></ol>
+      ${figure('sleep-cycle','Bedtime and animal-adoption interface sequence',1279,637,'Home → nighttime session → wake-up → adoption · Screens cropped from the original interface board.')}
+    </section>
+
+    <section class="sp-section" id="progression" aria-labelledby="spProgressTitle"><p class="sp-eyebrow">02 / PROGRESSION &amp; FEEDBACK</p><h2 id="spProgressTitle">A routine becomes a collection.</h2>
+      <div class="sp-feature"><div class="sp-prose"><h3>Give progress a visible place</h3><ul><li><strong>Manor:</strong> adopted animals appear in a shared home view.</li><li><strong>Collection:</strong> unlocked animals and silhouettes show what has been found and what remains.</li><li><strong>Animal details:</strong> profiles add information and context to each collection entry.</li></ul></div>${figure('pet-collection','Animal collection and profile mockups',1280,630,'Collection screens · Unlocked animals, silhouettes, and individual profiles.')}</div>
+      <div class="sp-feature"><div class="sp-prose"><h3>Make the pattern readable</h3><p>The journal organizes bedtime, wake-up time, duration, a displayed rating, and adopted animals into daily, weekly, and monthly views.</p><p>This is a proposed feedback interface; the supplied materials do not establish how sleep quality would be measured.</p></div>${figure('sleep-log','Daily weekly and monthly sleep-log mockups',1000,595,'Journal views · A daily record alongside weekly and monthly summaries.')}</div>
+    </section>
+
+    <section class="sp-section" id="social-design" aria-labelledby="spSocialTitle"><p class="sp-eyebrow">03 / SOCIAL DESIGN</p><h2 id="spSocialTitle">From personal goals<br>to shared encouragement.</h2><ul class="sp-decisions"><li><h3>Visit a friend's manor</h3><p>Friend cards connect to another person's collection and provide an encouragement action.</p></li><li><h3>Create or join a team</h3><p>Users can search for a team, invite friends, and work toward a shared goal.</p></li><li><h3>Collect together</h3><p>Rare-animal rewards give a team goal a visible outcome in the collection system.</p></li></ul>
+      ${figure('team-goals','Team creation and shared animal-goal mockups',1279,623,'Team flow · Find or create a group, set a goal, and view collective progress.')}
+      <details class="sp-reference"><summary>View friend and manor-visit screens <span aria-hidden="true">＋</span></summary>${figure('friends','Friend list and manor-visit mockups',1000,588,'Friends · Profile cards, manor visits, and adding a friend.')}</details>
+    </section>
+
+    <section class="sp-section" id="architecture" aria-labelledby="spArchitectureTitle"><p class="sp-eyebrow">04 / ARCHITECTURE &amp; PROTOTYPE</p><h2 id="spArchitectureTitle">One daily loop.<br>Six connected destinations.</h2><p class="sp-section-lede">The information architecture connects the sleep session to the journal, collection, friends, teams, and settings. The session is the recurring action; the other areas give it context and continuity.</p>
+      <ul class="sp-destinations" aria-label="Information architecture"><li><strong>Sleep</strong><span>Start, wake, adopt</span></li><li><strong>Journal</strong><span>Review records</span></li><li><strong>Collection</strong><span>Browse animal profiles</span></li><li><strong>Friends</strong><span>Visit and encourage</span></li><li><strong>Teams</strong><span>Work toward shared goals</span></li><li><strong>Settings</strong><span>Manage preferences</span></li></ul>
+      ${figure('wireframes','Low-fidelity mobile wireframes',1400,571,'Low-fidelity screens from the design boards · Lists, cards, dialogs, and session states.')}
+      <p class="sp-note"><strong>Visual direction.</strong> Pastel greens and blues, hand-drawn icons, and a day-to-night manor connect the interface to the collection theme. These are the project's original visual choices.</p>
+    </section>
+
+    <section class="sp-section sp-reflection" id="reflection" aria-labelledby="spReflectionTitle"><div><p class="sp-eyebrow">05 / REFLECTION</p><h2 id="spReflectionTitle">Encourage a return.<br>Leave room for real life.</h2></div><div class="sp-prose"><p>The original concept removes a random animal after three consecutive days without reaching the goal. A next iteration should test whether this motivates a return or creates guilt, and explore more forgiving recovery options.</p><p>Other priorities are testing the bedtime-to-adoption flow, deciding what sleep data the app can reliably collect, and defining user control over information shared with friends and teams.</p><p>The supplied materials document the interface concept and prototype designs; they do not demonstrate improved sleep or long-term habit change.</p></div></section>
+    <p class="sp-credits">Original project: 眠宠庄园, presented as “Sleep Farm” on the design boards and “Sleep Pet Manor” in this portfolio. Images are cropped from the supplied competition materials; UI text remains in its original Chinese. Individual artwork credits and teammate names have not yet been supplied.</p>
+    <div class="sp-bottom-nav"><a class="back" href="projects.html">← Back to Game Design</a><a class="back" href="#overview">Back to top ↑</a></div>`;
+})();

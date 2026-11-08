@@ -1,8 +1,60 @@
 /* Homepage introduction, discipline feedback, and project presentation. */
+/* Desktop first-screen spacing follows available browser height. */
+@media(min-width:1001px) {
+  body[data-page="home"] .hero { min-height:100svh; padding-top:clamp(116px,15svh,144px); padding-bottom:32px; }
+  body[data-page="home"] .hero-content { row-gap:12px; }
+  body[data-page="home"] .earth-worldbar { margin-bottom:8px; padding-bottom:10px; }
+  body[data-page="home"] .hero .player-status { margin-bottom:12px; }
+  body[data-page="home"] .hero h1 { font-size:clamp(4rem,13svh,8rem); line-height:1; margin:12px 0 8px; }
+  body[data-page="home"] .hero .earth-quest-label { margin:14px 0 5px; }
+  body[data-page="home"] .hero .subtitle { font-size:clamp(1.75rem,5svh,3rem); margin-bottom:14px; }
+  body[data-page="home"] .hero .contact-info { margin-bottom:12px; }
+  body[data-page="home"] .hero-actions { margin-top:20px; }
+  body[data-page="home"] .discipline-launcher { margin-top:28px; }
+  body[data-page="home"] .discipline-launcher button { padding-block:18px; }
+}
+/* Raise only the world and player status rows in spacious desktop windows. */
+@media(min-width:1800px) and (min-height:900px) {
+  body[data-page="home"] .earth-worldbar,
+  body[data-page="home"] .hero .player-status { transform:translateY(clamp(-104px,-7.5svh,-65px)); }
+}
 @media(min-width:1001px) { body[data-page="home"] .about-stats { grid-template-columns:repeat(3,minmax(0,1fr)); } }
 .hero { min-height: 88vh; height:auto; padding:160px 6vw 80px; }
 .hero-content { width:100%; max-width:1400px; text-align:left; }
 .hero .player-status { justify-content:flex-start; flex-wrap:wrap; }
+.earth-worldbar { display:flex; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:1.5rem; padding-bottom:1rem; border-bottom:1px solid var(--border); color:var(--muted); font:500 .66rem/1.6 Consolas,monospace; letter-spacing:.1em; }
+.earth-world-title { display:inline-flex; align-items:center; gap:.6rem; color:var(--accent); font-weight:700; }
+.earth-world-title svg { width:25px; height:25px; flex-shrink:0; }
+.earth-online { --online-green:#237342; color:var(--online-green); background:color-mix(in srgb,var(--online-green) 8%,var(--surface)); padding:.1rem .4rem; border:1px solid color-mix(in srgb,var(--online-green) 45%,var(--border)); border-radius:2px; font-size:.58rem; letter-spacing:.12em; }
+[data-theme="dark"] .earth-online { --online-green:#7ee4a2; }
+.earth-world-clock { display:flex; flex-wrap:wrap; justify-content:flex-end; gap:.7rem; text-align:right; }
+.earth-world-clock time { font-variant-numeric:tabular-nums; min-width:9ch; color:var(--text); }
+.hero .earth-quest-label { font:600 .64rem/1.6 Consolas,monospace; color:var(--accent); letter-spacing:.13em; margin:1.4rem 0 .4rem; }
+.hero-player-intro { min-width:0; }
+.earth-player-log { min-width:0; margin:0; padding:1rem 0; border-block:1px solid var(--border); background:transparent; }
+.earth-panel-header { display:flex; align-items:center; justify-content:space-between; gap:1rem; cursor:pointer; list-style:none; }
+.earth-panel-header::-webkit-details-marker { display:none; }
+.earth-panel-header #playerLogTitle { font:700 .95rem/1.4 Consolas,monospace; margin:0; color:var(--text); }
+.earth-panel-toggle { color:var(--accent); font:400 1.2rem/1 Consolas,monospace; }
+.earth-player-log[open] .earth-panel-header { padding-bottom:.9rem; border-bottom:1px solid var(--border); }
+.earth-player-log[open] .earth-panel-toggle { transform:rotate(45deg); }
+.earth-panel-header:focus-visible { outline:2px solid var(--accent); outline-offset:6px; }
+.earth-panel-caption { color:var(--muted); font-size:.75rem; line-height:1.6; margin:.85rem 0 1.5rem; }
+.earth-player-log dl { display:grid; grid-template-columns:1fr; gap:1.3rem; margin:0; }
+.earth-player-log dt { color:var(--accent); font:650 .6rem/1.6 Consolas,monospace; letter-spacing:.08em; margin-bottom:.6rem; }
+.earth-player-log dd { color:var(--muted); font-size:.82rem; line-height:1.75; margin:0; }
+.earth-player-log a { color:var(--text); text-underline-offset:4px; }
+.earth-panel-skills { min-height:0; padding:1.2rem 0; margin:1.2rem 0; border-block:1px solid var(--border); }
+.earth-panel-skills h3 { margin:0 0 .7rem; color:var(--accent); font:650 .6rem/1.6 Consolas,monospace; letter-spacing:.08em; }
+.earth-skill-list { list-style:none; display:flex; flex-wrap:wrap; gap:.5rem; margin:0; padding:0; }
+.earth-skill-list li { font:.72rem/1.6 Consolas,monospace; color:var(--text); padding:.3rem .55rem; border:1px solid var(--border); background:color-mix(in srgb,var(--accent) 4%,var(--surface)); border-radius:2px; }
+body[data-page="home"] .hero-content { display:grid; grid-template-columns:minmax(0,1fr) minmax(290px,340px); column-gap:clamp(2rem,4vw,4rem); row-gap:1rem; align-items:start; }
+.hero-content>.earth-worldbar,.hero-content>.discipline-launcher { grid-column:1 / -1; }
+.hero-content>.earth-player-log { grid-column:2; grid-row:2; }
+.hero-content>.hero-player-intro { grid-column:1; grid-row:2; }
+body[data-page="home"] .hero-content:not(:has(>.earth-player-log)) { grid-template-columns:minmax(0,1fr); }
+@media(max-width:1199px) { body[data-page="home"] .hero-content { grid-template-columns:1fr; row-gap:1.5rem; } .hero-content>.earth-player-log { grid-column:1; grid-row:auto; margin-top:.5rem; } .earth-player-log dl { grid-template-columns:repeat(2,minmax(0,1fr)); } .earth-player-log .earth-panel-sidequests { grid-template-columns:1fr; } }
+@media(max-width:600px) { .earth-worldbar { align-items:flex-start; font-size:.6rem; } .earth-world-clock { display:grid; gap:.15rem; } .earth-player-log dl { grid-template-columns:1fr; gap:1rem; } }
 .hero h1 { font-size:clamp(4rem,9vw,8rem); margin:24px 0 12px; line-height:1.05; }
 .hero h1::before,.hero h1::after { display:none; }
 .hero .subtitle { font-size:clamp(1.5rem,3.4vw,3rem); opacity:1; animation:none; margin:0 0 20px; }
@@ -46,7 +98,7 @@
 .filter-btn { font-size:.9rem; border-radius:4px; transition:background .2s, color .2s, transform .2s; }
 .filter-btn:focus-visible { outline-color:var(--work-accent); }
 .filter-btn[aria-pressed="true"] { background:var(--work-accent); border-color:var(--work-accent); color:var(--surface); }
-.projects-grid { grid-template-columns:repeat(3,minmax(0,1fr)); grid-auto-rows:1fr; align-items:stretch; gap:28px; }
+.projects-grid { grid-template-columns:repeat(3,minmax(0,1fr)); grid-auto-rows:1fr; align-items:stretch; gap:24px; }
 .projects-grid .project-card { border-radius:8px 8px 0 8px; overflow:hidden; background:var(--surface); border:1px solid var(--border); border-bottom:4px solid var(--work-accent); box-shadow:4px 6px 0 color-mix(in srgb,var(--work-accent) 12%,transparent); transition:opacity .26s ease,transform .32s ease,border-color .2s; }
 .projects-grid .project-card.visible { animation:none; transform:none; opacity:1; }
 .projects-grid .project-card:hover,.projects-grid .project-card:focus-visible { transform:none; border-color:var(--work-accent); box-shadow:7px 10px 0 color-mix(in srgb,var(--work-accent) 22%,transparent); }
@@ -132,18 +184,15 @@ body[data-page="projects"] #nav { backdrop-filter:none; background:var(--page); 
 .projects-grid .level-card .project-image.has-photo::before { display:none; }
 .projects-grid .level-card .project-content {
   flex:1;
-  display:grid;
-  grid-template-rows:auto auto auto minmax(5.75rem,1fr) auto;
-  align-items:start;
-  padding:24px 24px 20px;
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  padding:20px 22px 18px;
 }
-.projects-grid .level-card .project-content h3 { grid-row:1; min-height:2.4em; padding-right:0; }
-.projects-grid .level-card .project-content .date { grid-row:2; }
-.projects-grid .level-card .card-summary { grid-row:3; height:4.95em; }
-.projects-grid .level-card .project-tags { grid-row:4; margin-bottom:20px; }
-@container(max-width:300px) {
-  .projects-grid .level-card .project-content { grid-template-rows:auto auto auto minmax(7.5625rem,1fr) auto; }
-}
+.projects-grid .level-card .project-content h3 { min-height:0; padding-right:0; margin:0 0 8px; }
+.projects-grid .level-card .project-content .date { margin:0 0 10px; }
+.projects-grid .level-card .card-summary { height:auto; min-height:0; margin:0; }
+.projects-grid .level-card .project-tags { margin:12px 0 16px; }
 .projects-grid .level-card .project-content h3::after { content:none; }
 .projects-grid .level-card .project-tags span {
   color:var(--work-accent);
@@ -157,8 +206,8 @@ body[data-page="projects"] #nav { backdrop-filter:none; background:var(--page); 
   justify-content:space-between;
   align-items:center;
   gap:12px;
-  margin-top:0;
-  padding-top:16px;
+  margin-top:auto;
+  padding-top:12px;
   font-size:.72rem;
   line-height:1.4;
 }

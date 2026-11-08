@@ -1,0 +1,22 @@
+Mode: built-in image_gen, reference-based cover redesign.
+Reference: previously generated horizontal desert tank background.
+
+Redesign this horizontal tabletop game cover as a polished finished 16:9 landscape cover WITH English typography. Input image is the background edit target: preserve the hand-painted desert tank artwork, warm sand/cream palette, muted blue-gray sky and main tank on lower right. Keep illustration recognizable, no new characters. Design with a strong editorial grid, generous margins about 5%, dark ink and warm ivory, restrained military field-manual typography, no childish fonts or random HUD graphics. Typography must be exceptionally legible and all text accurately spelled.
+Composition: left 47% is the information column; right 53% showcases the artwork and unobstructed tank. Add a sophisticated dark desaturated blue-gray translucent gradient over the left only, feathered naturally into the image, to support ivory typography; not a heavy opaque rectangular card. Title in upper left, bold condensed uppercase sans-serif, two lines BATTLEFIELD / 3036, with 3036 large but subordinate to BATTLEFIELD. Under title, Overview and Winning Conditions in two clearly separated text groups aligned to left. Thin cream rules and tiny ochre accent may establish hierarchy. Preserve the tanks in lower scene. Credits in a shallow dark translucent footer band at bottom, laid out in tidy horizontal columns, with sufficient padding and readable small type. No mockup, no surrounding room: output the flat cover art itself filling the entire canvas.
+Use ONLY this exact copy, with natural line breaks; do not add other text:
+"BATTLEFIELD"
+"3036"
+"OVERVIEW"
+"In 3036, the battlefield is filled with hidden directional mines. Command a tank, outmaneuver rival crews, and find your way out."
+"WINNING CONDITIONS"
+"01  Be the first tank to escape."
+"02  Or be the last player standing."
+"Lose all your lives and you are eliminated."
+"CREDITS"
+"Design & Rules"
+"Chunyu Ji · Xinrui Wang"
+"Design & Graphic Design"
+"Emily Cai"
+"Illustration"
+"ChatGPT"
+Retain all names exactly. Prioritize visual hierarchy, mature confident typography and ample breathing space. The image must be horizontal 16:9, as high resolution as available.

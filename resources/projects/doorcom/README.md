@@ -16,11 +16,11 @@ Two-person collaboration. Chunyu confirmed responsibility for overall game conce
 
 The current first chapter has five stages: PawsAndWhiskers, KitchenChronicles, SoundOn, LikeMe, InOrOut. The final stage branches between multiplying robot-verification prompts and a ladder/falling/screen-off exit. Closing the application is a game behavior, not an action taken by the website.
 
-The user-published gameplay demo is https://youtu.be/L7IZA6z1K0A, embedded below the introduction with the YouTube privacy-enhanced player. `demo.mp4` is retained as source material and is no longer loaded by the webpage. `door-mark.svg` remains the project listing graphic, not artwork from the team and not a gameplay screenshot. No runtime playtest, measured playtime, evaluation outcomes, or playable build is claimed.
+The updated user-published gameplay demo is https://youtu.be/_B7o-G5e18o, embedded below the introduction with the YouTube privacy-enhanced player. The supplied `Walkthrough.mp4` and `FullWalktrough.mp4` remain source videos and are not loaded by the webpage. The user-supplied itch.io link, https://clarieji.itch.io/doorcom, is available as a prominent Play on itch.io button. The listing uses `cover.png` through `cover-art-{640,1280}.webp`, replacing the titled cover previews. Cover artwork is not labeled as gameplay. No runtime playtest, measured playtime, or evaluation outcome is claimed.
 
 ## Useful additions
 
-Six 1280 × 720 WebP gameplay stills are extracted from the supplied `demo.mp4`, without added scene elements: `gameplay-portal` (13s), `gameplay-changing-hub` (38s), `gameplay-animal-room` (8s), `gameplay-recipe-clues` (23s), `gameplay-captcha` (48s), and `gameplay-fall` (53s). They accompany the gameplay, level-design, and ending sections. Captions describe the visible moment; the captcha frame does not claim to show the later prompt flood. Click an image to open the full-size still.
+The November 7 screenshots replace the removed older gameplay assets. Quality-88, 1280px-wide WebP versions preserve the source proportions: `menu.png` → `current-menu.webp`; `1.png` → `current-animals.webp`; `2.png` → `current-recipe.webp`; `3.png` → `current-hub.webp`; `4.png` → `current-captcha.webp`; `5.png` → `current-fall.webp`. These appear in the gameplay, level-design, and ending sections. Captions describe the visible frame; the captcha still does not claim to show the later prompt flood. Clicking opens the larger web image. Original PNGs remain unchanged. `cover.png` is a separate supplied door image and is not presented as a playable scene.
 
 1. Confirm the two coded stages, collaborator credit, and project duration.
 2. Additional gameplay captures of SoundOn and LikeMe, not included in the short demo's selected frames.
