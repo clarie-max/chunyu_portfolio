@@ -1,5 +1,9 @@
 # Ergonomic Mouse
 
+## Confirmed software and skills
+
+The user confirmed personally operating Python and MediaPipe for the hand-data work, and Fusion 360 for 3D modeling. The shared project toolset now includes these alongside clay models and measurement grids. Applied skills include testing, data collection, hand-landmark analysis, form evaluation, and 3D modeling.
+
 Oct–Nov 2024 two-person project. Chunyu confirmed responsibility for testing, data collection, and modeling. Do not attribute all research, Python/MediaPipe coding, or design decisions solely to Chunyu; collaborator name and detailed task breakdown are not supplied.
 
 ## Sources and scope

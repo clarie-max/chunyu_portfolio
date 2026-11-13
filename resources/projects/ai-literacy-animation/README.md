@@ -2,6 +2,8 @@
 
 ## Portfolio presentation
 
+The user confirmed using Jianying for animation/video production and editing. The English-only public tool list uses `Jianying`; it is not silently relabeled as the international CapCut product.
+
 `resources/ai-literacy-case.js` and `.css` provide the dedicated case study. No cover image or full-film player is inserted. The existing listing thumbnail remains a scene still.
 
 The revised layout is English-only in authored page text. Original animation frames remain unchanged. An introductory overview and project facts lead into the person-with-tools analogy, four explanatory steps, three annotated scenes, personal contributions, and teaching use. Course/instructor details sit in a labeled background column near the outcome, rather than interrupting the introduction. Technical qualifications are available through a native details disclosure.

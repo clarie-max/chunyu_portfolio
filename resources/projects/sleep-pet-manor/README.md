@@ -4,6 +4,8 @@ Mar–Apr 2025, three-person project. User confirmed: originated the idea, desig
 
 ## Sources
 
+The user confirmed Figma for the architecture and prototype work. It is recorded in the shared Software & Tools block separately from the applied design and production skills.
+
 - `poster-01.jpg`: title 眠宠庄园 / Sleep Farm, young-adult motivation, two personas and user journey. The personas are presented as design materials, not verified interview participants or a quantitative study.
 - `poster-02.jpg`: home, bedtime/wake screens, animal adoption, journals, collection, friend visits, team goals, and settings. Specifies that after three consecutive missed-goal days a random animal leaves. Webpage treats this as a design rule needing evaluation, not a proven intervention.
 - `poster-03.jpg`: low-fidelity wireframes and interface montage.

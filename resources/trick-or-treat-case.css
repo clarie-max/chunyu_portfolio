@@ -49,6 +49,7 @@
 .battlefield-case .bf-cover figcaption { display:flex; flex-wrap:wrap; gap:.35rem 1rem; justify-content:space-between; }
 .battlefield-case .bf-cover figcaption a { display:inline; text-underline-offset:3px; }
 .battlefield-case .bf-card-feature { align-items:center; }
+.battlefield-case .bf-card-feature>.tt-photo { width:100%;max-width:380px;justify-self:center; }
 .bf-card-pair { display:grid; grid-template-columns:1fr 1fr; gap:1rem; align-items:start; max-width:430px; }
 .bf-card-pair .tt-photo { max-width:205px; }
 .bf-playtest-photo { max-width:420px; }

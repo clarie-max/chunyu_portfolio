@@ -1,0 +1,47 @@
+.music-painting-case .mp-eyebrow { color:var(--accent);font:700 .7rem/1.7 Consolas,monospace;letter-spacing:.08em; }
+.music-painting-case h1 { font-size:clamp(3rem,7.5vw,6.6rem);line-height:1.03;letter-spacing:-.055em;margin:1rem 0; }
+.mp-tagline { font-size:clamp(1.6rem,3vw,2.6rem);line-height:1.25;letter-spacing:-.035em;margin:1.2rem 0; }
+.mp-lede { max-width:820px;color:var(--muted);font-size:clamp(1.05rem,1.6vw,1.2rem);line-height:1.8; }
+.mp-facts { display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.5rem;padding:1.3rem 0;margin:2rem 0 1rem;border-block:1px solid var(--border); }
+.mp-facts dt { color:var(--accent);font:700 .7rem/1.6 Consolas,monospace;text-transform:uppercase;margin-bottom:.5rem; }
+.mp-facts dd { margin:0;font-size:.95rem;line-height:1.7; }
+.mp-contribution { max-width:960px;color:var(--muted);line-height:1.8; }
+.mp-contribution strong { color:var(--text); }
+.mp-nav { display:flex;flex-wrap:wrap;gap:.8rem 1.5rem;margin:1.5rem 0 2.5rem;font:.8rem/1.7 Consolas,monospace; }
+.mp-nav a,.mp-note a { text-underline-offset:4px; }
+.mp-section { margin-top:clamp(3.5rem,7vw,6rem);padding-top:1.2rem;border-top:1px solid var(--border);scroll-margin-top:95px; }
+.mp-opening { margin-top:3rem;scroll-margin-top:95px; }
+.mp-section h2,.mp-opening h2 { font-size:clamp(2rem,3.8vw,3.3rem);line-height:1.15;letter-spacing:-.045em;margin:1rem 0 1.5rem; }
+.mp-section h3 { font-size:1.2rem;line-height:1.4;margin:.6rem 0 1rem; }
+.mp-section p,.mp-section li,.mp-opening p { color:var(--muted);line-height:1.85; }
+.mp-section .mp-eyebrow,.mp-opening .mp-eyebrow { color:var(--accent); }
+.mp-three { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem;margin:2rem 0; }
+.mp-three article { border-top:2px solid var(--accent);padding-top:1rem; }
+.mp-opening,.mp-split,.mp-tracks { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.5rem,4vw,3rem);align-items:start; }
+.mp-opening { align-items:center; }
+.mp-figure { min-width:0;margin:1.5rem 0 0;background:var(--surface);border:1px solid var(--border);border-radius:4px;overflow:hidden; }
+.mp-figure a { display:block; }
+.mp-figure img { display:block;width:100%;height:auto; }
+.mp-figure figcaption { color:var(--muted);padding:.75rem 1rem;font-size:.8rem;line-height:1.65; }
+.mp-opening>.mp-figure { margin:0; }
+.mp-render img { background:#fff;max-height:420px;object-fit:contain; }
+.mp-materials { margin-block:1rem 2rem; }
+.mp-materials .mp-figure img { aspect-ratio:2.5;object-fit:contain; }
+.mp-tracks { margin-block:2rem; }
+.mp-tracks article { border-top:2px solid var(--accent);padding-top:1rem; }
+.mp-tracks ol { padding-left:1.25rem; }
+.mp-tracks li { padding-left:.2rem;margin-bottom:.5rem; }
+.mp-system { display:flex;align-items:center;gap:.8rem;padding:1.3rem;border-block:1px solid var(--border);font: .85rem/1.7 Consolas,monospace;color:var(--accent); }
+.mp-system span { flex:1;min-width:0; }
+.mp-control,.mp-scope { padding:1.2rem 1.4rem;border-left:3px solid var(--accent);background:var(--surface); }
+.mp-prototypes .mp-figure img { aspect-ratio:4/3;object-fit:contain; }
+.mp-results { margin-block:2rem; }
+.mp-results .mp-figure img { aspect-ratio:2.5;object-fit:contain; }
+.mp-details { margin-top:2rem;border-block:1px solid var(--border);padding:1rem 0; }
+.mp-details summary { cursor:pointer;font-weight:600;line-height:1.7; }
+.mp-section .mp-note,.mp-source { color:var(--muted);font-size:.85rem;line-height:1.7; }
+.mp-source { margin-top:3rem; }
+.mp-video { display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--border);background:#101010;border-radius:5px; }
+.music-painting-case a:focus-visible,.mp-details summary:focus-visible { outline:2px solid var(--accent);outline-offset:5px; }
+@media(max-width:900px) { .mp-three { gap:1rem; }.mp-system { flex-direction:column;align-items:stretch; }.mp-system b { transform:rotate(90deg);align-self:center; } }
+@media(max-width:700px) { .mp-opening,.mp-split,.mp-tracks,.mp-three { grid-template-columns:1fr; }.mp-facts { grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem; }.mp-nav { gap:.7rem 1rem; }.mp-prototypes .mp-figure img { aspect-ratio:auto; }.mp-render { max-width:480px;width:100%;margin-inline:auto; } }

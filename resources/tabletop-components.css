@@ -1,0 +1,59 @@
+.tt-section.tc-section { margin-top:2rem;padding-top:1rem; }
+.tt-section.tc-section h2 { font-size:1.2rem;line-height:1.4;letter-spacing:-.02em;margin:0 0 .4rem; }
+.tc-section .tt-section-lede { font-size:.88rem;line-height:1.7;margin:0; }
+.tc-gallery { display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.85rem;align-items:start;max-width:780px;margin-top:1rem; }
+.tc-item { min-width:0;margin:0; }
+.tc-media { display:flex;align-items:center;justify-content:center;height:105px; }
+.tc-media img { display:block;width:100%;height:100%;object-fit:contain; }
+.tc-item figcaption { padding:.45rem 0 0;color:var(--muted);font-size:.75rem;line-height:1.4;text-align:center; }
+@media(max-width:600px) { .tc-gallery { grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem .7rem;max-width:420px; }.tc-media { height:90px; } }
+@media(max-width:360px) { .tc-media { height:76px; } }
+
+/* ToT: three compact hands of cards; the existing Battlefield strip stays separate. */
+.tc-fans { --card-width:100px;display:contents; }
+.tt-section .tc-fan-group h3 { margin:0;font-size:.85rem;font-weight:600;text-align:center;line-height:1.5;color:var(--muted); }
+.tc-fan { position:relative;height:calc(var(--card-width)*1.6 + 36px);isolation:isolate; }
+.tc-fan-card { --fan-angle:12deg;--fan-spread:.26;position:absolute;left:50%;bottom:16px;width:var(--card-width);padding:0;border:0;border-radius:5px;background:none;appearance:none;cursor:pointer;z-index:var(--order);transform:translateX(calc(-50% + var(--position)*var(--card-width)*var(--fan-spread)));-webkit-tap-highlight-color:transparent; }
+.tc-fan-card img { display:block;width:100%;height:auto;transform-origin:50% 100%;transform:rotate(calc(var(--position)*var(--fan-angle)));filter:drop-shadow(0 2px 3px rgba(0,0,0,.16));transition:transform .22s ease,filter .22s ease;pointer-events:none; }
+.tc-fan-card:focus-visible { outline:2px solid var(--accent);outline-offset:5px;z-index:10; }
+.tc-fan-card[aria-pressed="true"],.tc-fan-card:focus-visible { z-index:10; }
+.tc-fan-card[aria-pressed="true"] img,.tc-fan-card:focus-visible img { transform:translateY(-28px) rotate(0deg);filter:drop-shadow(0 7px 5px rgba(0,0,0,.2)); }
+@media(hover:hover) and (pointer:fine) { .tc-fan-card:hover { z-index:10; }.tc-fan-card:hover img { transform:translateY(-28px) rotate(0deg);filter:drop-shadow(0 7px 5px rgba(0,0,0,.2)); } }
+@media(max-width:600px) { .tc-fans { --card-width:clamp(46px,14vw,60px);gap:.5rem; }.tc-fan-card { --fan-angle:10deg;transform:translateX(calc(-50% + var(--position)*var(--card-width)*.16)); }.tt-section .tc-fan-group h3 { font-size:.75rem; }.tc-fan-card[aria-pressed="true"] img,.tc-fan-card:focus-visible img { transform:translateY(-22px) rotate(0deg); } }
+@media(prefers-reduced-motion:reduce) { .tc-fan-card img { transition:none; } }
+.tc-fan-many .tc-fan-card { --fan-angle:3deg;--fan-spread:.19;transform:translateX(calc(-50% + var(--position)*var(--card-width)*var(--fan-spread))); }
+@media(max-width:600px) { .tc-fan-many .tc-fan-card { --fan-angle:2.5deg;--fan-spread:.11; } }
+@media(max-width:360px) { .tc-fan-many .tc-fan-card { --fan-spread:.065; } }
+@media(min-width:601px) and (max-width:999px) { .tc-fans { --card-width:88px;gap:1rem; } }
+@media(min-width:601px) and (max-width:720px) { .tc-fans { --card-width:68px; } }
+@media(max-width:600px) { .tc-fans { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+
+/* The board is a larger visual alongside the small card fans. */
+.treat-case .tc-section { position:relative;border-top:0; }
+.treat-case .tc-section::before { content:"";position:absolute;top:0;left:0;right:0;border-top:1px solid var(--border);pointer-events:none; }
+.tc-component-layout { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem 1rem;align-items:end;margin-top:1rem; }
+.tc-basket { display:block;width:220px;height:auto;margin:0;justify-self:center; }
+.tc-basket img { display:block;width:100%;height:auto; }
+.tc-basket figcaption { margin-top:.5rem;text-align:center;color:var(--muted);font-size:.85rem;line-height:1.5;font-weight:600; }
+@media(min-width:1000px) {
+  .tc-component-layout { grid-template-columns:repeat(4,minmax(0,1fr));gap:1.5rem; }
+  .treat-case .tc-section::before { right:calc(12.5% + clamp(130px,12.5vw,170px) + 1rem); }
+  .tc-basket { width:clamp(260px,25vw,340px);margin-top:-80px; }
+}
+@media(min-width:1000px) and (max-width:1199px) { .treat-case .tc-fans { --card-width:84px;gap:1rem; } }
+@media(max-width:600px) { .tc-basket { width:clamp(150px,45vw,190px); } }
+@media(max-width:600px) { .tc-basket figcaption { font-size:.75rem; } }
+.treat-case #components + #design-decisions { margin-top:1.75rem; }
+
+/* Battlefield: four evenly spaced component families, matching the compact ToT layout. */
+.bf-component-terrain,.bf-component-mines { display:flex;justify-content:center;align-items:flex-end;height:calc(var(--card-width)*1.6 + 36px);padding-bottom:16px;gap:6px; }
+.bf-component-terrain { flex-direction:column;align-items:center;justify-content:flex-end;gap:4px; }
+.bf-component-terrain img { display:block;width:calc(var(--card-width)*1.6);height:auto; }
+.battlefield-case .bf-component-terrain { height:auto;min-height:calc(var(--card-width)*1.6 + 36px); }
+.battlefield-case .tc-fan-many .tc-fan-card { --fan-spread:.28;--fan-angle:4deg; }
+.bf-component-mines img { display:block;width:var(--card-width);height:auto; }
+.bf-component-health { display:flex;justify-content:center;align-items:flex-end;height:calc(var(--card-width)*1.6 + 36px);padding-bottom:16px; }
+.bf-component-health img { display:block;width:calc(var(--card-width)*1.6);height:auto; }
+.battlefield-case #components + #design-decisions { margin-top:1.75rem; }
+@media(min-width:1000px) and (max-width:1199px) { .battlefield-case .tc-fans { --card-width:84px; } }
+@media(max-width:600px) { .battlefield-case .tc-fan-many .tc-fan-card { --fan-spread:.19;--fan-angle:3deg; } }

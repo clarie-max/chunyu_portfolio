@@ -2,6 +2,8 @@
 
 Mar–Jun 2025 five-person service/UX project. Chunyu confirmed a management/leadership role, overall project planning, service-flow design, and creation of the final concept map. Public role label: Project Lead. Do not attribute all interface or other team work solely to Chunyu. Teammate names have not been supplied.
 
+The user confirmed personally using Figma for this project. It is included in the shared Software & Tools block.
+
 The five-person design project and the paper have different contributions: Chunyu independently wrote the paper under the supervision of 刘镇 (Zhen Liu), as explicitly clarified by the user. This does not change the publisher's authorship record: Zhen Liu and Chunyu Ji. Do not describe the paper as written by the five-person project team or call Chunyu the sole published author.
 
 ## Available evidence

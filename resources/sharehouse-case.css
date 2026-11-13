@@ -1,0 +1,50 @@
+.sharehouse-case .sh-eyebrow,.sh-label { color:var(--accent); font:700 .7rem/1.7 Consolas,monospace; letter-spacing:.09em; }
+.sharehouse-case h1 { font-size:clamp(3.4rem,8vw,7rem); line-height:1; letter-spacing:-.06em; margin:1rem 0; }
+.sh-tagline { font-size:clamp(1.5rem,3vw,2.5rem); line-height:1.25; letter-spacing:-.035em; margin:1.2rem 0; }
+.sh-lede { max-width:780px; color:var(--muted); font-size:clamp(1.05rem,1.6vw,1.2rem); line-height:1.8; }
+.sh-facts { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1.5rem; padding:1.3rem 0; margin:2rem 0 1rem; border-block:1px solid var(--border); }
+.sh-facts dt { color:var(--accent); font:700 .67rem/1.6 Consolas,monospace; text-transform:uppercase; letter-spacing:.08em; margin-bottom:.5rem; }
+.sh-facts dd { margin:0; font-size:.92rem; line-height:1.7; }
+.sh-contribution { max-width:950px; color:var(--muted); font-size:.95rem; line-height:1.8; }
+.sh-contribution strong { color:var(--text); }
+.sh-nav { display:flex; flex-wrap:wrap; gap:1rem 1.5rem; margin:1.5rem 0 2.5rem; font:.8rem/1.7 Consolas,monospace; }
+.sh-nav a,.sh-source a { text-underline-offset:4px; }
+.sh-opening,.sh-two-col { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(1.5rem,5vw,4rem); align-items:center; }
+.sh-section { margin-top:clamp(3.5rem,7vw,6rem); padding-top:1.2rem; border-top:1px solid var(--border); scroll-margin-top:95px; }
+.sh-section h2,.sh-opening h2 { font-size:clamp(2rem,3.8vw,3.3rem); line-height:1.15; letter-spacing:-.045em; margin:1rem 0 1.5rem; }
+.sh-section h3,.sh-opening h3 { font-size:1.2rem; line-height:1.4; margin:.5rem 0 1rem; }
+.sh-section p,.sh-section li,.sh-opening p { color:var(--muted); font-size:1rem; line-height:1.85; }
+.sh-section .sh-eyebrow,.sh-opening .sh-eyebrow { color:var(--accent); font-size:.7rem; }
+.sh-section-lede { max-width:800px; margin-bottom:2rem; }
+.sh-figure { margin:0; min-width:0; border:1px solid var(--border); border-radius:5px; overflow:hidden; background:var(--surface); }
+.sh-figure>a { display:block; }
+.sh-figure picture { display:block; }
+.sh-figure img { display:block; width:100%; height:auto; }
+.sh-figure figcaption { padding:.85rem 1rem; font-size:.82rem; line-height:1.7; color:var(--muted); }
+.sh-insights { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.8rem; margin-top:2rem; }
+.sh-insights article { border-top:2px solid var(--accent); padding-top:1rem; }
+.sh-insights .sh-label { color:var(--accent); font-size:.65rem; }
+.sh-insights p { font-size:.95rem; }
+.sh-response { border-top:1px solid var(--border); padding-top:1rem; }
+.sh-section strong { color:var(--text); }
+.sh-details { border-block:1px solid var(--border); margin-top:2rem; }
+.sh-details summary { padding:1.2rem 0; cursor:pointer; font-size:.95rem; font-weight:600; color:var(--accent); }
+.sh-interview { max-width:650px; padding-bottom:1.5rem; }
+.sh-loop { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1.5rem; padding:0; list-style:none; margin:2rem 0; }
+.sh-loop li { border-top:1px solid var(--border); padding-top:1rem; }
+.sh-loop span { color:var(--accent); font:700 .67rem/1.6 Consolas,monospace; letter-spacing:.06em; }
+.sh-loop h3 { font-size:1.1rem; }
+.sh-loop p { font-size:.95rem; }
+.sh-section .sh-note { border-left:2px solid var(--accent); padding-left:1.2rem; font-size:.9rem; max-width:900px; }
+.sh-flow { margin-top:3rem; }
+.sh-flow>p { max-width:800px; }
+.sh-supporting { display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); gap:1.5rem; align-items:start; padding-bottom:1.5rem; }
+.sh-reflection { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.2fr); gap:clamp(1.5rem,5vw,4rem); }
+.sh-reflection ul { padding-left:1.2rem; }
+.sh-reflection li { margin-bottom:1rem; }
+.sh-source { margin-top:3rem; color:var(--muted); font-size:.85rem; line-height:1.8; }
+.sh-bottom-nav { display:flex; flex-wrap:wrap; justify-content:space-between; gap:1rem; border-top:1px solid var(--border); padding-top:2rem; margin-top:2rem; }
+.sharehouse-case a:focus-visible,.sh-details summary:focus-visible { outline:2px solid var(--accent); outline-offset:5px; }
+@media(max-width:1000px) { .sh-facts,.sh-loop { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:800px) { .sh-opening,.sh-two-col,.sh-reflection,.sh-supporting { grid-template-columns:1fr; } .sh-insights { grid-template-columns:1fr; gap:1.5rem; } }
+@media(max-width:480px) { .sh-facts { gap:1.2rem 1rem; } .sh-facts dd { font-size:.85rem; } .sh-loop { grid-template-columns:1fr; } }

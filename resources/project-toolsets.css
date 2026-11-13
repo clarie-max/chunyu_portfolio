@@ -1,0 +1,11 @@
+/* A compact shared vocabulary across otherwise distinct project case studies. */
+#caseStudy .project-toolset { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.5fr); gap:1rem 2.5rem; padding:1.2rem 0; margin:1.5rem 0; border-block:1px solid var(--border); }
+#caseStudy .project-toolset h2 { color:var(--accent); font:700 .68rem/1.6 Consolas,monospace; text-transform:uppercase; letter-spacing:.08em; margin:0 0 .7rem; }
+#caseStudy .project-toolset ul { display:flex; flex-wrap:wrap; gap:6px; list-style:none; padding:0; margin:0; }
+#caseStudy .project-toolset li { color:var(--text); font:.82rem/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; border:1px solid var(--border); border-radius:2px; padding:4px 9px; background:var(--surface); overflow-wrap:anywhere; }
+#caseStudy .project-toolset-skills-only { grid-template-columns:1fr; }
+#caseStudy .project-toolset-note { grid-column:1 / -1; color:var(--muted); font-size:.8rem; line-height:1.7; margin:0; }
+#caseStudy .project-facts-normalized { grid-template-columns:repeat(var(--fact-columns),minmax(0,1fr)); }
+@media(max-width:800px) { #caseStudy .project-facts-normalized { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:600px) { #caseStudy .project-toolset { grid-template-columns:1fr; gap:1.2rem; } }
+@media(max-width:400px) { #caseStudy .project-facts-normalized { grid-template-columns:1fr; } }

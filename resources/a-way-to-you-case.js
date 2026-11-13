@@ -19,7 +19,7 @@
     </header>
     <dl class="away-facts" aria-label="Project facts">
       <div><dt>My role</dt><dd>Solo Designer &amp; Developer<br>Game &amp; Level Design</dd></div>
-      <div><dt>Engine</dt><dd>Unity · C# · URP</dd></div>
+      <div><dt>Engine</dt><dd>Unity · C#</dd></div>
       <div><dt>Format</dt><dd>Single-player<br>First-person exploration</dd></div>
       <div><dt>Focus</dt><dd>Sound · Spatial memory<br>Environmental storytelling</dd></div>
     </dl>

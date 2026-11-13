@@ -19,7 +19,7 @@
     <dl class="dc-facts" aria-label="Project facts">
       <div><dt>My role</dt><dd>Game Concept &amp; Level Designer<br>Unity Developer</dd></div>
       <div><dt>Team</dt><dd>Two-person collaboration</dd></div>
-      <div><dt>Tools</dt><dd>Unity · C# · URP</dd></div>
+      <div><dt>Tools</dt><dd>Unity · C#</dd></div>
       <div><dt>Current scope</dt><dd>Five stages · Two endings</dd></div>
     </dl>
     <div class="dc-contribution" aria-label="My contribution">

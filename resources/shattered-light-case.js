@@ -23,7 +23,7 @@
       <div><dt>My role</dt><dd>Solo Game Designer &amp; Developer<br>Level Design · User Research</dd></div>
       <div><dt>Origin</dt><dd>Undergraduate thesis<br>South China University of Technology</dd></div>
       <div><dt>Format</dt><dd>Single-player narrative prototype<br>Three connected chapters</dd></div>
-      <div><dt>Tools</dt><dd>Unity · C#<br>Figma · SPSS</dd></div>
+      <div><dt>Tools</dt><dd>Unity · C# · Figma</dd></div>
     </dl>
     <p class="sl-contribution"><strong>My contribution.</strong> I conducted the research, designed the chapter progression and interaction feedback, built the Unity prototype, and planned and analyzed the user evaluation.</p>
     <p class="sl-version-note"><strong>Current iteration.</strong> The school chapter has been reworked around presentation anxiety. The bedroom and park retain their earlier structure; their revisions are still ahead.</p>

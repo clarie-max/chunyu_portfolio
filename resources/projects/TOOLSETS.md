@@ -1,0 +1,11 @@
+# Project software, tools, and skills
+
+`resources/project-toolsets.js` owns the per-project lists, rendered by one shared component after each project's case script. `resources/project-toolsets.css` keeps these compact and responsive. Existing Tools / Engine / Project tools fact rows are removed at render time to avoid duplicates and mixed categories.
+
+Software and equipment must come from project evidence or user confirmation, not from visual resemblance. Skills describe the work documented for that project. A team's hardware or code must not be attributed to Chunyu when their contribution was structural design, testing, management, or another specific role. Music Painting Machine now lists the confirmed personal tools Fusion 360, Arduino, and Figma; Python audio analysis and model generation are described separately as parts of the team system.
+
+The user has confirmed Unity and C# for A Way to You and Doorcom and requested removing URP from all Unity project tool lists. Shattered Light lists Unity/C#/Figma; omit SPSS at the user's request while retaining data-analysis skills. SELF's existing source lists TouchDesigner/Leap Motion/Figma. Do not infer a render-pipeline skill from Unity use. Transformer is a model architecture, not a software application.
+
+Paper prototypes and printed cards are physical tools for the tabletop projects. The user has confirmed personally using Python, MediaPipe, and Fusion 360 for the ergonomic mouse, alongside clay models and measurement grids. TerraNova Walker's confirmed personal toolset is Fusion 360, Figma, and Arduino; do not infer sole control-code authorship from Arduino use.
+
+Additional user confirmations: ShareHouse, Sleep Pet Manor, and Huiju use Figma; AI Literacy Animation uses Jianying; Trick or Treat uses Figma and paper prototypes, with a browser adaptation planned; Battlefield uses Figma and Adobe Photoshop; Luckin Paw uses Fusion 360 and Figma; Echo Wood uses Python, Figma, and Jianying; Smart Garment Steamer uses Arduino, Fusion 360, and Figma; Music Painting Machine uses Fusion 360, Arduino, and Figma, with confirmed responsibility for concept, physical modeling and assembly, and Arduino control. The user prefers confirming one project at a time. Where software is unconfirmed, show confirmed skills without speculative tool names or public placeholders.
