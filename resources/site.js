@@ -98,7 +98,7 @@ filterButtons.forEach(button => {
             if (visible) { count++; card.classList.add('visible'); }
         });
         document.getElementById('projectFilterStatus').textContent = category === 'all'
-            ? `Showing all ${count} projects.` : `Showing ${count} projects in ${button.textContent.replace(/\d+/g, '').trim()}.`;
+            ? `Showing all ${count} projects.` : `Showing ${count} projects in ${{game:'Game Design',interactive:'Interactive Design',hardware:'Product & Hardware',service:'Service & UX'}[category]}.`;
         const url = new URL(location.href);
         if (category === 'game') url.searchParams.delete('category');
         else url.searchParams.set('category', category);

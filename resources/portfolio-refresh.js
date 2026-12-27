@@ -1,11 +1,11 @@
 (() => {
   const section = document.getElementById('projects');
   const copy = {
-    all: ['00','Different tools. A shared curiosity.','Games, tangible interactions, and everyday experiences — a collection of things I have designed, built, and tested.'],
-    game: ['01','Rules that invite players to explore.','Digital worlds and tabletop experiments, exploring player choice, spatial challenges, and the surprises that emerge through playtesting.'],
-    interactive: ['02','An action becomes a connection.','Gestures, physical inputs, and responsive feedback turn ideas into experiences people can participate in.'],
-    hardware: ['03','Ideas you can hold in your hands.','Physical prototypes and product systems, shaped around how people move, use, and understand objects.'],
-    service: ['04','Design around everyday lives.','Services and interfaces that connect individual needs with shared experiences.']
+    all: ['00','All Projects','Games, installations, products, and services.'],
+    game: ['01','Game Design','Unity prototypes and tabletop games.'],
+    interactive: ['02','Interactive Design','Gesture-based installations, creative coding, and animation.'],
+    hardware: ['03','Product & Hardware','Product concepts, mechanical models, and working prototypes.'],
+    service: ['04','Service & UX','Service systems and interface concepts for everyday routines.']
   };
   // Build a light card frame around the existing content and links.
   const cards = [...document.querySelectorAll('.projects-grid .project-card')];
@@ -14,13 +14,7 @@
     const shell = document.createElement('div');
     shell.className = 'project-card-shell';
     shell.append(...card.childNodes);
-    const header = document.createElement('div');
-    header.className = 'card-heading';
-    const category = document.createElement('span');
-    category.className = 'card-category';
-    category.textContent = card.dataset.label;
-    header.append(category);
-    shell.prepend(header);
+
     const corner = document.createElement('span');
     corner.className = 'card-corner';
     corner.setAttribute('aria-hidden', 'true');
@@ -100,10 +94,16 @@
   }
   if (!role) return;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const words = ['play.','discovery.','connection.'];
+  const languageWords = () => document.documentElement.lang === 'zh-CN' ? ['玩心留出空间。','探索留出空间。','联结留出空间。'] : ['play.','discovery.','connection.'];
+  let words = languageWords();
   let word = 0, length = words[0].length, deleting = true;
+  document.addEventListener('portfolio:languagechange', () => {
+    words = languageWords();
+    word = 0; length = words[0].length; deleting = true;
+    role.textContent = words[0];
+  });
   function tick() {
-    if (reduced.matches) { role.textContent = 'play.'; return; }
+    if (reduced.matches) { role.textContent = words[0]; return; }
     if (document.hidden) { setTimeout(tick,500); return; }
     length += deleting ? -1 : 1;
     role.textContent = words[word].slice(0,length);

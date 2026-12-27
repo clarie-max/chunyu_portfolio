@@ -1,0 +1,203 @@
+{
+  "errors": [],
+  "attributes": {
+    "chunyu_portfolio.html": [
+      "Switch to English",
+      "Switch to English"
+    ],
+    "projects.html?category=all": [
+      "Switch to English",
+      "Switch to English"
+    ],
+    "about.html": [
+      "Switch to English",
+      "Switch to English"
+    ],
+    "project-detail.html?project=doorcom": [
+      "Switch to English",
+      "Switch to English"
+    ],
+    "project-detail.html?project=a-way-to-you": [
+      "Switch to English",
+      "Switch to English"
+    ],
+    "project-detail.html?project=trick-or-treat": [
+      "Switch to English",
+      "Switch to English"
+    ],
+    "project-detail.html?project=battlefield-3036": [
+      "Switch to English",
+      "Switch to English"
+    ],
+    "project-detail.html?project=shattered-light": [
+      "Switch to English",
+      "Switch to English"
+    ],
+    "project-detail.html?project=self": [
+      "Switch to English",
+      "Switch to English"
+    ],
+    "project-detail.html?project=sharehouse": [
+      "Switch to English",
+      "Switch to English"
+    ],
+    "project-detail.html?project=terranova-walker": [
+      "Switch to English",
+      "Switch to English"
+    ],
+    "project-detail.html?project=luckin-paw": [
+      "Switch to English",
+      "Switch to English"
+    ],
+    "project-detail.html?project=huiju-flower-shop": [
+      "Switch to English",
+      "Switch to English"
+    ],
+    "project-detail.html?project=echo-wood": [
+      "Switch to English",
+      "Switch to English"
+    ],
+    "project-detail.html?project=sleep-pet-manor": [
+      "Switch to English",
+      "Switch to English"
+    ],
+    "project-detail.html?project=ergonomic-mouse": [
+      "Switch to English",
+      "Switch to English"
+    ],
+    "project-detail.html?project=smart-garment-steamer": [
+      "Switch to English",
+      "Switch to English"
+    ],
+    "project-detail.html?project=music-painting-machine": [
+      "Switch to English",
+      "Switch to English"
+    ],
+    "project-detail.html?project=ai-literacy-animation": [
+      "Switch to English",
+      "Switch to English"
+    ]
+  },
+  "english": {
+    "chunyu_portfolio.html": [
+      "Unity 3D",
+      "Unreal Engine 5",
+      "Blender",
+      "Fusion 360",
+      "C#",
+      "Python",
+      "TouchDesigner",
+      "Figma",
+      "USC"
+    ],
+    "projects.html?category=all": [
+      "Doorcom",
+      "Unity",
+      "C#",
+      "A Way to You",
+      "Trick or Treat",
+      "Battlefield 3036",
+      "Shattered Light",
+      "SELF",
+      "TouchDesigner",
+      "Leap Motion",
+      "ShareHouse",
+      "TerraNova Walker",
+      "Luckin Paw",
+      "UI/UX"
+    ],
+    "about.html": [
+      "K-pop",
+      "clarieji@outlook.com",
+      "USC · chunyuji@usc.edu",
+      "LinkedIn"
+    ],
+    "project-detail.html?project=doorcom": [
+      "Doorcom",
+      "Unity",
+      "C#",
+      "#PawsAndWhiskers",
+      "#KitchenChronicles",
+      "#SoundOn",
+      "#LikeMe",
+      "#InOrOut"
+    ],
+    "project-detail.html?project=a-way-to-you": [
+      "A Way to You",
+      "Unity",
+      "C#",
+      "A",
+      "B",
+      "C",
+      "Tab"
+    ],
+    "project-detail.html?project=trick-or-treat": [
+      "Trick or Treat",
+      "Peggy Zhu",
+      "Figma"
+    ],
+    "project-detail.html?project=battlefield-3036": [
+      "Battlefield 3036",
+      "Emily Cai",
+      "Figma",
+      "Adobe Photoshop"
+    ],
+    "project-detail.html?project=shattered-light": [
+      "Shattered Light",
+      "Unity",
+      "C#",
+      "Figma"
+    ],
+    "project-detail.html?project=self": [
+      "SELF",
+      "TouchDesigner",
+      "Leap Motion",
+      "Figma"
+    ],
+    "project-detail.html?project=sharehouse": [
+      "ShareHouse",
+      "Figma"
+    ],
+    "project-detail.html?project=terranova-walker": [
+      "TerraNova",
+      "Walker",
+      "Fusion 360",
+      "Figma",
+      "Arduino"
+    ],
+    "project-detail.html?project=luckin-paw": [
+      "Luckin Paw",
+      "Fusion 360",
+      "Figma"
+    ],
+    "project-detail.html?project=huiju-flower-shop": [
+      "Figma"
+    ],
+    "project-detail.html?project=echo-wood": [
+      "Python",
+      "Figma"
+    ],
+    "project-detail.html?project=sleep-pet-manor": [
+      "Figma"
+    ],
+    "project-detail.html?project=ergonomic-mouse": [
+      "Python",
+      "MediaPipe",
+      "Fusion 360"
+    ],
+    "project-detail.html?project=smart-garment-steamer": [
+      "Arduino",
+      "Fusion 360",
+      "Figma"
+    ],
+    "project-detail.html?project=music-painting-machine": [
+      "Fusion 360",
+      "Arduino",
+      "Figma"
+    ],
+    "project-detail.html?project=ai-literacy-animation": [
+      "liyue@scut.edu.cn"
+    ]
+  },
+  "layout": []
+}

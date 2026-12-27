@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Chinese edition paused: restore these localization includes when ready.
+    <script src="resources/language-boot.js"></script>
+    -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About — CJ</title>
@@ -10,6 +13,8 @@
     <link rel="stylesheet" href="resources/site.css">
     <link rel="stylesheet" href="resources/portfolio-refresh.css">
     <link rel="stylesheet" href="resources/page-navigation.css">
+    <link rel="stylesheet" href="resources/about-journal.css">
+    <!-- <link rel="stylesheet" href="resources/localization.css"> -->
 </head>
 <body data-page="about">
     <a class="skip-link" href="#pageContent">Skip to content</a>
@@ -30,35 +35,63 @@
     </nav>
     <main id="pageContent" tabindex="-1"><section class="personal-intro" id="beyond-games">
     <div class="personal-copy">
-      <p class="page-eyebrow">03 / ABOUT</p>
       <h1>Hi, I'm Chunyu.<br><em>Here's my other side.</em></h1>
-      <p>The games I play, the music I follow, and what I enjoy away from my desk.</p>
+      <!-- <p>xxxxx</p> -->
       <a class="text-link" href="#everyday">A little more about me ↓</a>
     </div>
-    <figure class="personal-photo"><img src="resources/images/lifestyle-photo.jpg" alt="Chunyu Ji" width="600" height="800"><figcaption>CHUNYU JI / THE PERSON BEHIND THE PROJECTS</figcaption></figure>
-  </section>
-  <section class="everyday-section" id="everyday">
-    <p class="page-eyebrow">BEYOND GAME DESIGN</p>
-    <h2>The other things I love.</h2>
-    <div class="interest-grid">
-      <article class="interest-card"><span>01 / MOVEMENT</span><span class="interest-mark" aria-hidden="true">↝</span><h3>Dance</h3><p>One of my interests beyond making games.</p></article>
-      <article class="interest-card"><span>02 / MUSIC</span><span class="interest-mark" aria-hidden="true">♫</span><h3>K-pop</h3><p>Another side of what I enjoy.</p></article>
-      <article class="interest-card"><span>03 / OFFLINE</span><span class="interest-mark" aria-hidden="true">↗</span><h3>Badminton</h3><p>Time away from the screen.</p></article>
-      <article class="interest-card"><span>04 / STRATEGY</span><span class="interest-mark" aria-hidden="true">● ○</span><h3>Go</h3><p>I play Go and hold an amateur 2-dan rank.</p></article>
+    <div class="journal-portrait">
+      <figure class="journal-print"><img src="resources/about/me1-960.webp" srcset="resources/about/me1-480.webp 480w, resources/about/me1-960.webp 960w" sizes="(max-width:768px) 78vw, 380px" alt="Chunyu Ji on a wooded path" width="960" height="720" fetchpriority="high"></figure>
+      <svg class="journal-spark" viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M40 6c1 26 9 32 31 34-24 2-30 10-31 34-2-25-10-32-31-34C31 38 38 31 40 6Z"/><path d="m64 8 2 7m7 7-7 1M10 65l-3 5"/></svg>
     </div>
   </section>
-  <section class="favorite-games" id="favorite-games">
-    <p class="page-eyebrow">ON THE PLAYER SIDE</p>
-    <h2>Games I keep coming back to.</h2>
-    <p class="games-intro">A place for my favorite games, time spent playing, and what makes each one stay with me.</p>
-    <!-- Add confirmed game titles, playtime, and personal notes here. -->
-    <p class="games-pending">My personal game shelf is coming soon.</p>
+  <section class="everyday-section" id="everyday">
+    <h2>The other things I love.</h2>
+    <!-- Personal photo collages. Empty prints reserve future images; captions await Chunyu's text. -->
+    <div class="journal-spread">
+      <article class="journal-entry journal-debate" aria-labelledby="debateTitle">
+        <div class="journal-photos journal-debate-photos">
+          <figure class="journal-print"><img src="resources/about/debate-960.webp" srcset="resources/about/debate-480.webp 480w, resources/about/debate-960.webp 960w" sizes="(max-width:680px) 65vw, 760px" alt="A classroom debate with a speaker standing beside the team" width="960" height="541" loading="lazy" decoding="async"></figure>
+          <figure class="journal-print"><img src="resources/about/debate-portrait-960.webp" srcset="resources/about/debate-portrait-480.webp 480w, resources/about/debate-portrait-960.webp 960w" sizes="(max-width:680px) 28vw, 250px" alt="Speaking into a microphone during a debate" width="960" height="1280" loading="lazy" decoding="async"></figure>
+        </div>
+        <h3 id="debateTitle">Debate</h3><!-- <p class="journal-caption">xxxxx</p> -->
+      </article>
+      <article class="journal-entry journal-dance" aria-labelledby="danceTitle">
+        <div class="journal-photos journal-dance-photos">
+          <figure class="journal-print journal-dance-main"><img src="resources/about/dance-960.webp" srcset="resources/about/dance-480.webp 480w, resources/about/dance-960.webp 960w" sizes="(max-width:680px) 90vw, 760px" alt="Group dance performance on a stage" width="960" height="435" loading="lazy" decoding="async"></figure>
+          <figure class="journal-print journal-dance-stage"><img src="resources/about/dance-stage-655.webp" srcset="resources/about/dance-stage-480.webp 480w, resources/about/dance-stage-655.webp 655w" sizes="(max-width:680px) 90vw, 760px" alt="Seven dancers performing together under purple stage lighting" width="655" height="249" loading="lazy" decoding="async"></figure>
+          <figure class="journal-print journal-dance-outdoor"><img src="resources/about/dance-outdoor-540.webp" srcset="resources/about/dance-outdoor-480.webp 480w, resources/about/dance-outdoor-540.webp 540w" sizes="(max-width:680px) 60vw, 250px" alt="Outdoor dance performance in a blue argyle vest against a purple backdrop" width="540" height="881" loading="lazy" decoding="async"></figure>
+        </div>
+        <h3 id="danceTitle">Dance</h3><!-- <p class="journal-caption">xxxxx</p> -->
+      </article>
+      <article class="journal-entry journal-kpop" aria-labelledby="kpopTitle">
+        <div class="journal-photos"><figure class="journal-print journal-blank" aria-hidden="true"></figure></div>
+        <h3 id="kpopTitle">K-pop</h3><!-- <p class="journal-caption">xxxxx</p> -->
+      </article>
+      <article class="journal-entry journal-badminton" aria-labelledby="badmintonTitle">
+        <div class="journal-photos"><figure class="journal-print journal-blank" aria-hidden="true"></figure></div>
+        <h3 id="badmintonTitle">Badminton</h3><!-- <p class="journal-caption">xxxxx</p> -->
+      </article>
+      <article class="journal-entry journal-go" aria-labelledby="goTitle">
+        <div class="journal-photos"><figure class="journal-print journal-blank" aria-hidden="true"></figure></div>
+        <h3 id="goTitle">Go</h3><!-- <p class="journal-caption">xxxxx</p> -->
+        <!-- Confirmed Go rank: amateur 2-dan. Caption to be supplied by Chunyu. -->
+      </article>
+      <article class="journal-entry journal-crafts" aria-labelledby="craftsTitle">
+        <div class="journal-photos journal-collage">
+          <figure class="journal-print journal-craft-main"><img src="resources/about/crafts-miniatures-960.webp" srcset="resources/about/crafts-miniatures-480.webp 480w, resources/about/crafts-miniatures-960.webp 960w" sizes="(max-width:680px) 88vw, 680px" alt="Miniature wooden instrument, paper fans, and small lanterns on a desk" width="960" height="720" loading="lazy" decoding="async"></figure>
+          <figure class="journal-print journal-craft-fold"><img src="resources/about/crafts-origami-960.webp" srcset="resources/about/crafts-origami-480.webp 480w, resources/about/crafts-origami-960.webp 960w" sizes="(max-width:680px) 52vw, 340px" alt="A small folded-paper bird on a desk" width="960" height="1280" loading="lazy" decoding="async"></figure>
+          <figure class="journal-print journal-craft-small"><img src="resources/about/crafts-walnuts-480.webp" sizes="(max-width:680px) 28vw, 190px" alt="Two textured walnuts resting in a hand" width="480" height="480" loading="lazy" decoding="async"></figure>
+        </div>
+        <h3 id="craftsTitle">Crafts</h3><!-- <p class="journal-caption">xxxxx</p> -->
+      </article>
+    </div>
   </section>
+  <!-- Favorite-games section paused until titles and personal notes are ready. -->
 <section id="contact">
         <h2 class="section-title">Let's Connect</h2>
         <div class="contact-content">
             <p style="font-size: 1.2rem; color: var(--muted); margin-bottom: 2rem;">
-                Looking for a game, level design, or interactive experience intern? I'd love to bring my systems thinking, research, and prototyping skills to your team.
+                I'm looking for internships in game design, level design, and interactive experiences.
             </p>
             <div class="contact-links">
                 <button type="button" class="contact-link" data-copy-email="clarieji@outlook.com" title="Copy email address" aria-label="Copy email address: clarieji@outlook.com">
@@ -87,5 +120,9 @@
     <script src="resources/portfolio-refresh.js"></script>
     <script src="resources/project-navigation.js"></script>
     <script src="resources/page-navigation.js"></script>
+    <!-- Chinese translations and language switch retained for later.
+    <script src="resources/locale-zh.js"></script>
+    <script src="resources/localization.js"></script>
+    -->
 </body>
 </html>

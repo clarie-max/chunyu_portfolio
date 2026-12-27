@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Chinese edition paused: restore these localization includes when ready.
+    <script src="resources/language-boot.js"></script>
+    -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projects — CJ</title>
@@ -10,6 +13,7 @@
     <link rel="stylesheet" href="resources/site.css">
     <link rel="stylesheet" href="resources/portfolio-refresh.css">
     <link rel="stylesheet" href="resources/page-navigation.css">
+    <!-- <link rel="stylesheet" href="resources/localization.css"> -->
 </head>
 <body data-page="projects">
     <a class="skip-link" href="#pageContent">Skip to content</a>
@@ -29,17 +33,21 @@
         </div>
     </nav>
     <main id="pageContent" tabindex="-1"><section id="projects" data-discipline="game">
-        <h1 class="section-title">Game & Interactive Work</h1>
-        <div class="discipline-intro"><span class="discipline-index" id="disciplineIndex" aria-hidden="true">01</span><div><p class="discipline-kicker">SELECT A DISCIPLINE / EXPLORE A DIFFERENT SIDE</p><h3 id="disciplineTitle">Rules that invite players to explore.</h3><p id="disciplineDescription">Digital worlds and tabletop experiments, exploring player choice, spatial challenges, and the surprises that emerge through playtesting.</p></div></div>
+        <h1 class="section-title">Project</h1>
+        <div class="discipline-intro"><span class="discipline-index" id="disciplineIndex" aria-hidden="true">01</span><div><h3 id="disciplineTitle">Game Design</h3><p id="disciplineDescription">Unity prototypes and tabletop games.</p></div></div>
         <div class="projects-filter" role="group" aria-label="Filter projects by discipline">
             <button class="filter-btn" type="button" data-filter="all" aria-pressed="false">ALL <span class="filter-count">17</span></button>
-            <button class="filter-btn" type="button" data-filter="game" aria-pressed="true">GAME DESIGN <span class="filter-count">6</span></button>
+            <button class="filter-btn" type="button" data-filter="game" aria-pressed="true">GAME DESIGN <span class="filter-count">7</span></button>
             <button class="filter-btn" type="button" data-filter="interactive" aria-pressed="false">INTERACTIVE DESIGN <span class="filter-count">5</span></button>
             <button class="filter-btn" type="button" data-filter="hardware" aria-pressed="false">PRODUCT &amp; HARDWARE <span class="filter-count">4</span></button>
             <button class="filter-btn" type="button" data-filter="service" aria-pressed="false">SERVICE &amp; UX <span class="filter-count">2</span></button>
         </div>
-        <p class="sr-only" id="projectFilterStatus" aria-live="polite">Showing 6 projects in Game Design.</p>
+        <p class="sr-only" id="projectFilterStatus" aria-live="polite">Showing 7 projects in Game Design.</p>
         <div class="projects-grid">
+            <div class="project-card" data-project="trust-me-be-happy" data-category="game" data-label="GAME DESIGN">
+                <div class="project-image has-photo" style="background:#65c5d0"><img src="resources/projects/trustmebehappy/card-preview.webp" alt="Trust Me, Be Happy! cover: a smiling angel reaches toward the player" width="630" height="500" loading="eager" decoding="async" style="object-fit:contain"></div>
+                <div class="project-content"><h3>Trust Me, Be Happy!</h3><p class="date">Team Course Project · 2026</p><p>A narrative incremental game where spreading happiness becomes a race to undo the world you helped create.</p><div class="project-tags"><span>Game Design</span><span>Production</span><span>Playtest Research</span></div></div>
+            </div>
             <div class="project-card" data-project="doorcom" data-category="game" data-label="GAME DESIGN">
                 <div class="project-image has-photo"><img src="resources/projects/doorcom/cover-art-640.webp" srcset="resources/projects/doorcom/cover-art-640.webp 640w, resources/projects/doorcom/cover-art-1280.webp 1280w" sizes="(max-width:600px) calc(100vw - 64px), (max-width:1000px) 45vw, 448px" alt="Doorcom cover artwork: floating doors in a gray room, with one open doorway at the center" style="object-fit:contain" width="1280" height="720" loading="eager" decoding="async"></div>
                 <div class="project-content"><h3>Doorcom</h3><p class="date">Unity Prototype · 2026</p><p>A surreal puzzle game about curiosity, changing rooms, and the pull of an endless feed.</p><div class="project-tags"><span>Spatial Puzzles</span><span>Unity</span><span>C#</span></div></div>
@@ -86,7 +94,8 @@
                 <div class="project-content">
                     <h3>ShareHouse</h3>
                     <p class="date">July 2025 - Oct 2025</p>
-                    <p>A household collaboration app that makes domestic and emotional labor visible through NFC task tracking, shared scheduling, contribution data, and family-friendly feedback.</p>
+                    <p>A household app concept for planning chores, recording contributions, and discussing responsibilities.</p>
+                    <div class="project-tags"><span>Service Design</span><span>User Research</span><span>Figma</span></div>
                 </div>
             </div>
 
@@ -95,7 +104,8 @@
                 <div class="project-content">
                     <h3>TerraNova Walker</h3>
                     <p class="date">Jan 2025 - Apr 2025</p>
-                    <p>A metamorphic robot built around three movement states and multiple Arduino-controlled gaits, exploring traversal rules, state transitions, and adapting movement to different terrain.</p>
+                    <p>A wheel-leg robot prototype with a folding body, adjustable height, and multiple gaits.</p>
+                    <div class="project-tags"><span>Structural Design</span><span>Fusion 360</span><span>Arduino</span></div>
                 </div>
             </div>
 
@@ -104,7 +114,8 @@
                 <div class="project-content">
                     <h3>Luckin Paw</h3>
                     <p class="date">Sept 2024 - Dec 2024</p>
-                    <p>A children's oral-care experience built around a repeatable action-and-reward loop, multimodal feedback, and playful physical interactions without relying on screen time.</p>
+                    <p>A children's oral-care concept with a cat-shaped companion, guided brushing screens, and a parent app.</p>
+                    <div class="project-tags"><span>User Research</span><span>UI Design</span><span>Figma</span></div>
                 </div>
             </div>
 
@@ -124,7 +135,7 @@
                 <div class="project-content">
                     <h3>Huiju Flower Shop</h3>
                     <p class="date">Mar 2025 - Jun 2025</p>
-                    <p>A floral service concept connecting community activities, a welcoming physical space, and a mobile companion for discovery, booking, and plant care.</p>
+                    <p>A community flower-service concept connecting workshops, activity booking, and plant-care records.</p>
                     <div class="project-tags"><span>Service Design</span><span>UI/UX</span><span>Community</span><span>Research</span></div>
                 </div>
             </div>
@@ -134,7 +145,8 @@
                 <div class="project-content">
                     <h3>Echo Wood</h3>
                     <p class="date">Apr 2025 - Jun 2025</p>
-                    <p>A public interactive “tree hollow” for waiting spaces. Hand gestures uncover messages by theme, then invite visitors to share, react, and continue the conversation through a QR-linked service.</p>
+                    <p>A waiting-space installation prototype: wave to reveal a message, like it, or scan to reply.</p>
+                    <div class="project-tags"><span>Gesture Recognition</span><span>Python</span><span>Figma</span></div>
                 </div>
             </div>
 
@@ -143,7 +155,7 @@
                 <div class="project-content">
                     <h3>Sleep Pet Manor</h3>
                     <p class="date">Mar 2025 - Apr 2025</p>
-                    <p>A mobile UI/UX concept connecting sleep goals with animal collection, journals, and shared team challenges.</p>
+                    <p>A sleep-routine app concept where meeting bedtime goals adds animals to a shared manor.</p>
                     <div class="project-tags"><span>Game Systems</span><span>UI/UX</span><span>Prototyping</span><span>Production</span></div>
                 </div>
             </div>
@@ -154,6 +166,7 @@
                     <h3>Ergonomic Mouse</h3>
                     <p class="date">Oct 2024 - Nov 2024</p>
                     <p>An ergonomic mouse for women aged 18–25, grounded in a 42-response survey, hand-landmark analysis, five clay prototypes, and user form testing.</p>
+                    <div class="project-tags"><span>Ergonomics</span><span>Python</span><span>MediaPipe</span><span>Fusion 360</span></div>
                 </div>
             </div>
 
@@ -162,7 +175,8 @@
                 <div class="project-content">
                     <h3>Smart Garment Steamer</h3>
                     <p class="date">Apr 2025 - Jun 2025</p>
-                    <p>Vertical-space intelligent steam care machine with foldable structure, integrating steaming, UVC sterilization, and deodorizing. Saves 78% floor space while achieving 99.97% sterilization efficiency.</p>
+                    <p>A vertical garment-care concept for briefly worn clothing, developed through CAD and a small-scale physical model.</p>
+                    <div class="project-tags"><span>Prototyping</span><span>Fusion 360</span><span>Arduino</span></div>
                 </div>
             </div>
 
@@ -171,7 +185,8 @@
                 <div class="project-content">
                     <h3>Music Painting Machine</h3>
                     <p class="date">Oct 2024 - Jan 2025</p>
-                    <p>A dual-pen kinetic drawing machine that turns audio energy and music-style analysis into unique physical drawings on a rotating disc.</p>
+                    <p>A dual-pen drawing machine that maps audio energy and musical style onto rotating paper.</p>
+                    <div class="project-tags"><span>Motion Control</span><span>Arduino</span><span>Fusion 360</span></div>
                 </div>
             </div>
 
@@ -180,12 +195,13 @@
                 <div class="project-content">
                     <h3>AI Literacy Animation</h3>
                     <p class="date">Educational Animation</p>
-                    <p>An introductory animation that uses clear visual storytelling to explain Transformer and foundational artificial-intelligence concepts for beginners.</p>
+                    <p>A palace-comedy animation introducing Transformer through a misunderstood request and magical glasses.</p>
+                    <div class="project-tags"><span>Storyboarding</span><span>Animation</span><span>Video Editing</span><span>Jianying</span></div>
                 </div>
             </div>
         </div>
 
-        
+
     </section></main>
     <footer class="page-turner" aria-label="Browse portfolio pages">
       <a href="chunyu_portfolio.html">← Home</a>
@@ -196,5 +212,9 @@
     <script src="resources/portfolio-refresh.js"></script>
     <script src="resources/page-navigation.js"></script>
     <script src="resources/project-navigation.js"></script>
+    <!-- Chinese translations and language switch retained for later.
+    <script src="resources/locale-zh.js"></script>
+    <script src="resources/localization.js"></script>
+    -->
 </body>
 </html>

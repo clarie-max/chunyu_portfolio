@@ -1,6 +1,9 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <!-- Chinese edition paused: restore these localization includes when ready.
+  <script src="resources/language-boot.js"></script>
+  -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Project case study by Chunyu Ji.">
@@ -98,15 +101,19 @@
   <link rel="stylesheet" href="resources/luckin-paw-case.css">
   <link rel="stylesheet" href="resources/garment-steamer-case.css">
   <link rel="stylesheet" href="resources/project-toolsets.css">
+  <link rel="stylesheet" href="resources/trust-me-be-happy-case.css">
+  <link rel="stylesheet" href="resources/visual-evidence.css">
+  <!-- <link rel="stylesheet" href="resources/localization.css"> -->
 </head>
 <body>
   <header class="topbar">
     <a class="back" href="projects.html">← Back to projects</a>
-    <div class="case-id">CASE STUDY // <span id="caseNumber">01</span></div>
+    <!-- Retain the hooks used by case renderers; the repeated category is hidden. -->
+    <div class="case-id" hidden>CASE STUDY // <span id="caseNumber">01</span></div>
     <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch theme" title="Switch theme">◐</button>
   </header>
   <main class="wrap" id="caseStudy">
-    <div class="category" id="category"></div>
+    <div class="category" id="category" hidden></div>
     <h1 id="title"></h1>
     <div class="date" id="date"></div>
     <div class="hero-visual" id="visual"></div>
@@ -123,85 +130,372 @@
       <h2 class="visual-process-heading" id="visualProcessHeading">Visual process</h2>
       <div class="media-grid" id="mediaGrid"></div>
     </section>
-    <div class="bottom-nav"><a class="back" href="projects.html">← Return to all projects</a><span class="case-id">END OF CASE FILE</span></div>
+    <div class="bottom-nav"><a class="back" href="projects.html">← Return to all projects</a></div>
   </main>
   <script>
     const projects = {
-      'shattered-light': { category:'Game Design', title:'Shattered Light', date:'Thesis & Ongoing Prototype · 2026', visual:'<img src="resources/projects/shattered-light/card-preview-1280.webp" alt="Shattered Light concept illustration, not a gameplay capture">', role:'Solo Game Designer, Level Designer, Researcher & Unity Developer', tools:'Unity · C# · Figma', focus:'Narrative systems · Level design · User testing', story:[
-        '<strong>Current prototype.</strong> A first-person narrative project about taking small actions under academic stress. The school chapter has been reworked around presentation anxiety: reply to a friend, try a first sentence, and decide how to enter together.',
-        '<strong>Chapter structure.</strong> The school story records choices without a mood score or a requirement to complete every activity. The bedroom and park retain their earlier dialogue and object-interaction structure; their narrative revisions are still ahead.',
-        '<strong>My contribution.</strong> I defined the experience, structured the three-level emotional arc, designed the interaction and feedback systems, built the Unity prototype, and planned the research and user testing.',
-        '<strong>Earlier thesis evaluation.</strong> In a single-session study with 13 students, the mean System Usability Scale score was 80.8/100, and mean CBT knowledge accuracy was 48.5% before play and 88.7% afterward. These results belong to the earlier thesis build, not the current school revision, and do not establish long-term emotional improvement.'
-      ], media:[
-        {src:'resources/projects/shattered-light/gameplay/level-02-dialogue-thesis.jpg',alt:'Earlier prototype dialogue choices after missing a hike',caption:'Earlier thesis capture. Bedroom narrative revision is pending.'},
-        {src:'resources/projects/shattered-light/gameplay/level-03-objective-thesis.jpg',alt:'Earlier prototype park mission and inventory',caption:'Earlier thesis capture. Park narrative revision is pending.'}
-      ]},
-      'self': { category:'Interactive Art', title:'SELF', date:'Sept 2025 – Nov 2025', visual:'<img src="resources/projects/self/experience-wide.webp" alt="Hands illuminated by the SELF installation projection">', role:'Solo Designer & Maker', tools:'Leap Motion · TouchDesigner · Figma', focus:'Embodied interaction · Identity · Self-reflection', story:['A solo interactive installation exploring private identity and social presentation through gesture, sound, and projected forms.', 'Hands enter an acrylic frame and shape a visual response across a calm-to-noisy-to-calm soundscape. The mappings serve as an artistic metaphor, not a measurement of emotion or personality.'] },
-      'sharehouse': { category:'Service & UX', title:'ShareHouse', date:'July 2025 – Oct 2025', visual:'<img src="resources/projects/sharehouse/hero-image.png" alt="ShareHouse household collaboration app interface">', role:'Service & UX Designer', tools:'NFC · Mobile UI · Data visualization', focus:'Domestic collaboration · Emotional labor', story:['<strong>Overview.</strong> ShareHouse is a household collaboration system for making domestic and emotional labor visible, discussable, and easier to coordinate across family members.', '<strong>Research.</strong> Surveys and interviews surfaced unequal task division, low recognition of invisible work, mismatched standards of cleanliness, and conflict around responsibility. The research mapped the needs of caregivers, partners, and children.', '<strong>System design.</strong> NFC-supported task records connect to a mobile app for household setup, shared schedules, contribution history, personal data, and family rankings. The system turns fragmented chores into a shared view of participation.', '<strong>Experience goal.</strong> The app pairs practical scheduling with lightweight feedback and family incentives, helping members recognize contributions and build a fairer daily rhythm together.'] },
-      'terranova-walker': { category:'Product & Hardware', title:'TerraNova Walker', date:'Jan 2025 – Apr 2025', visual:'<img src="resources/projects/terranova-walker/robot-hero.png" alt="TerraNova Walker metamorphic spider robot">', role:'Designer & Prototyper', tools:'Arduino · Mechanical prototyping', focus:'Traversal · State transitions', story:['<strong>Overview.</strong> TerraNova Walker is a metamorphic spider robot with three movement configurations and multiple Arduino-controlled gaits.', '<strong>Design focus.</strong> The project explores movement rules, state transitions, and how one mechanical system can adapt its traversal behavior to different terrain.'], media:[{src:'resources/projects/terranova-walker/terrain-view-side.png',alt:'TerraNova Walker side view across rocky terrain',caption:'Side view: chassis, linkages, and wheel-leg configuration in a rocky environment.'},{src:'resources/projects/terranova-walker/terrain-view-top.png',alt:'TerraNova Walker top view across rocky terrain',caption:'Top view: the articulated mechanical structure and terrain-ready stance.'},{src:'resources/projects/terranova-walker/project-poster.png',alt:'TerraNova Walker project poster',caption:'Project overview, movement configurations, and prototype development.',wide:true}] },
-      'luckin-paw': { category:'Product & Hardware', title:'Luckin Paw', date:'Sept 2024 – Dec 2024', visual:'<img src="resources/projects/luckin-paw/product-overview.png" alt="Luckin Paw children’s oral-care product overview">', role:'Product & Experience Designer', tools:'Physical prototyping · Mobile UX · Multimodal feedback', focus:'Behavior loop · Children’s experience', story:['<strong>Overview.</strong> Luckin Paw is a children’s oral-care experience built around a repeatable action-and-reward loop, playful physical interaction, and a companion app for families.', '<strong>Product system.</strong> The cat-paw-shaped base stores replaceable brush heads and includes a disinfection lamp in the toothbrush cover. The physical product provides a screen-light alternative while making the routine feel more approachable.', '<strong>Guided play.</strong> Children follow brushing animations, receive real-time encouragement, and unlock avatar content with earned points. The system turns a daily routine into a short, understandable sequence of actions and feedback.', '<strong>Family layer.</strong> A parent-facing app supports tutorial viewing, brushing records, progress tracking, rewards, and related service content—making long-term habit development visible without centering the child experience on screens.'], media:[{src:'resources/projects/luckin-paw/child-interaction-flow.png',alt:'Luckin Paw child-facing interaction flow',caption:'Child-facing flow: onboarding, guided brushing, rewards, and character interaction.'},{src:'resources/projects/luckin-paw/app-system.png',alt:'Luckin Paw mobile app and family service system',caption:'Family service layer: tutorials, brushing records, progress views, and reward-related features.',wide:true},{src:'resources/projects/luckin-paw/project-poster.jpg',alt:'Luckin Paw project poster',caption:'Product concept and physical-system presentation.'}] },
-      'who-am-i': { category:'Interactive Design', title:'Who Am I', date:'Independent Project', visual:'🤔', role:'Interaction Designer', tools:'Interactive media', focus:'Identity · Self-perception', story:['An introspective interactive-media exploration of personal identity, examining the relationship between internal self-perception and the identities constructed through external representation.'] },
-      'huiju-flower-shop': { category:'Service & UX', title:'Huiju Flower Shop', date:'Mar 2025 – Jun 2025', visual:'<img src="resources/projects/huiju-flower-shop/service-system-map.webp" alt="Huiju proposed service ecosystem">', role:'Service & UX Design · Research Co-author', tools:'Service mapping · Mobile UX', focus:'Floral activities · Community participation', story:['A service concept connecting floral activities, physical space, and mobile touchpoints for middle-aged and older flower enthusiasts.', 'Related research co-authored with Zhen Liu: <a href="https://doi.org/10.1007/978-3-032-30080-5_7" target="_blank" rel="noopener noreferrer">Read the HCII 2026 paper ↗</a>.'], media:[{src:'resources/projects/huiju-flower-shop/app-interface-flow.webp',alt:'Huiju mobile interface concept',caption:'Activity discovery, registration, visit services, and plant-care records.',wide:true}] },
-      'echo-wood': { category:'Interactive Design', title:'Echo Wood', date:'Apr 2025 – Jun 2025', visual:'<img src="resources/projects/echo-wood/hero-image.png" alt="Echo Wood interactive installation">', demo:'resources/projects/echo-wood/demo.mp4', demoLabel:'Interactive demo', demoNote:'Current demo version. English subtitles will be added in a later update.', role:'Interaction Designer & Developer', tools:'Python · Hand tracking · QR-linked service', focus:'Public interaction · Emotional sharing', story:['<strong>Overview.</strong> Echo Wood is a public interactive “tree hollow” for people waiting in transit spaces. It offers a short pause for reading, reacting to, and sharing small thoughts with strangers.', '<strong>Interaction.</strong> A waving gesture uncovers a hidden message. Different colors signal different themes, such as pressure release, encouragement, or everyday observations. A like gesture creates immediate feedback and reveals that someone else has seen the message.', '<strong>Service layer.</strong> Visitors can scan a QR code to submit a “tree bell,” receive reactions or replies, and reconnect through a lightweight public-account or app service after leaving the installation.', '<strong>Design rationale.</strong> The concept shifts the passive subway “tree hollow” display into a warm, legible interaction that fits short waiting periods and supports low-pressure emotional expression.'] },
-      'sleep-pet-manor': { category:'Game Systems · UI & UX', title:'Sleep Pet Manor', date:'Mar 2025 – Apr 2025', visual:'<img src="resources/projects/sleep-pet-manor/interface-overview.webp" alt="Sleep Pet Manor interface mockups">', role:'Concept Originator · Producer · Architecture & Prototyping', tools:'Information architecture · Low- and high-fidelity UI', focus:'Sleep-goal loop · Collection · Social encouragement', story:['A three-person mobile UI/UX concept connecting sleep goals with animal collection, journals, and team challenges. I originated the idea and designed the overall architecture and prototype as producer. The project was entered in the Lanqiao Cup competition.'] },
-      'ergonomic-mouse': { category:'Product & Hardware', title:'Ergonomic Mouse', date:'Oct 2024 – Nov 2024', visual:'<img src="resources/projects/ergonomic-mouse/final-axon.webp" alt="Final mouse form from the project report">', role:'Testing · Data Collection · 3D Modeling', tools:'Project tools: Python · MediaPipe · Clay studies · 3D modeling', focus:'Ergonomics · User research · Form evaluation', story:['<strong>Project.</strong> A two-person mouse form study for women aged 18–25. My contribution was testing, data collection, and 3D modeling.', '<strong>Process.</strong> The team used a 42-response survey, hand measurements from 16 women, and five clay form studies. Feedback guided development of the second model.', '<strong>Outcome.</strong> Curved support and a tilted scroll wheel were intended to improve fit and reach. Evaluation was subjective; no objective comparison with an ordinary mouse was completed.'] },
-      'smart-garment-steamer': { category:'Product & Hardware', title:'Smart Garment Steamer', date:'Apr 2025 – Jun 2025', visual:'<img src="resources/projects/smart-garment-steamer/project-poster.png" alt="Smart Garment Steamer project poster">', demo:'resources/projects/smart-garment-steamer/demo.mp4', demoLabel:'Product render', demoNote:'Rendered product demonstration.', role:'Product Designer', tools:'Mechanical design · Product prototyping', focus:'Space efficiency · Garment care', story:['<strong>Overview.</strong> A vertical-space steam-care machine with a foldable structure integrating steaming, UVC sterilization, and deodorizing.', '<strong>Design aim.</strong> The system consolidates several garment-care steps in a compact footprint, helping make daily care more space-efficient and approachable.'] },
-      'music-painting-machine': { category:'Interactive Design', title:'Music Painting Machine', date:'Oct 2024 – Jan 2025', visual:'<img src="resources/projects/music-painting-machine/hero-render.png" alt="Music Painting Machine wood prototype render">', demo:'resources/projects/music-painting-machine/demo.mp4', demoLabel:'Prototype demo', demoNote:'A kinetic drawing machine that turns music into physical visual output.', role:'Three-person design and technology project', tools:'Arduino · Python · Librosa · Musicnn · Transformer · MediaPipe', focus:'Music visualization · Kinetic drawing · Physical output', story:['<strong>Overview.</strong> A dual-pen kinetic drawing machine that turns music into physical artwork on a rotating paper disc. The project explores how audio can become an embodied visual experience rather than a screen-based visualization.', '<strong>Two-track system.</strong> One pen maps RMS energy extracted with Librosa into motion. The other interprets music style through Musicnn and an adapted Transformer model, then draws a corresponding generative pattern.', '<strong>Interaction and hardware.</strong> Arduino controls the turntable, stepper motors, and pen lift. MediaPipe recognizes an OK gesture to switch audio. The second prototype replaced slower motors and strengthened the structure to improve drawing precision.', '<strong>Outcome.</strong> The machine combines sound, movement, and drawing into one process, producing a distinct physical image for each listening session.'], media:[{src:'resources/projects/music-painting-machine/drawing-output-comparison.png',alt:'Music Painting Machine physical drawing outputs',caption:'Two physical drawing outcomes produced by the machine from different music inputs.',wide:true}] },
-      'ai-literacy-animation': { category:'Interactive Design', title:'AI Literacy Animation', date:'Educational Animation', visual:'<img src="resources/projects/ai-literacy-animation/animation-still-dialogue.png" alt="Animated characters explaining an AI concept">', role:'Animation Designer', tools:'Educational animation · Transformer · Visual storytelling', focus:'AI literacy · Beginner education', story:['<strong>Overview.</strong> An introductory animation project that explains foundational artificial-intelligence concepts through clear, approachable visual storytelling.', '<strong>Transformer, made approachable.</strong> The animation translates the Transformer model and related AI ideas into a beginner-friendly narrative, using visual explanation rather than technical jargon.', '<strong>Public presentation.</strong> This portfolio shares selected animation stills rather than the full film because of copyright restrictions. <a href="https://mp.weixin.qq.com/s/epikNeiEwUdZk046X9H8kw" target="_blank" rel="noreferrer">Read the official SCUT coverage ↗</a>.'], media:[{src:'resources/projects/ai-literacy-animation/animation-still-magic-glasses.png',alt:'Animation still introducing a magic glasses analogy for AI',caption:'Animation still: using a “magic glasses” analogy to introduce how a system helps interpret language.'},{src:'resources/projects/ai-literacy-animation/animation-still-collective-thought.png',alt:'Animation still showing multiple characters contributing to understanding',caption:'Animation still: a visual explanation of collective context and interpretation.'},{src:'resources/projects/ai-literacy-animation/animation-still-dialogue.png',alt:'Animation still with characters in dialogue',caption:'Animation still: a narrative scene used to make abstract AI ideas more approachable.',wide:true}] }
+      "trust-me-be-happy": {
+        "category": "Game Design",
+        "title": "Trust Me, Be Happy!",
+        "date": "November–December 2026",
+        "visual": "<img src=\"resources/projects/trustmebehappy/cover.webp\" alt=\"Trust Me, Be Happy! game cover\">",
+        "role": "Producer · Game Designer · Playtest Researcher",
+        "tools": "Production planning · Playtest documentation",
+        "focus": "Narrative systems · Production · Player research",
+        "story": ["A four-person narrative incremental game about spreading happiness and confronting the consequences."]
+      },
+      "shattered-light": {
+        "category": "Game Design",
+        "title": "Shattered Light",
+        "date": "Thesis & Ongoing Prototype · 2026",
+        "visual": "<img src=\"resources/projects/shattered-light/card-preview-1280.webp\" alt=\"Shattered Light concept illustration, not a gameplay capture\">",
+        "role": "Solo Game Designer, Level Designer, Researcher & Unity Developer",
+        "tools": "Unity · C# · Figma",
+        "focus": "Narrative systems · Level design · User testing",
+        "story": [
+          "A solo narrative prototype about academic stress. The revised school chapter explores presentation anxiety; the bedroom and park retain their thesis-era structure."
+        ],
+        "media": [
+          {
+            "src": "resources/projects/shattered-light/gameplay/level-02-dialogue-thesis.jpg",
+            "alt": "Earlier prototype dialogue choices after missing a hike",
+            "caption": "Earlier thesis capture. Bedroom narrative revision is pending."
+          },
+          {
+            "src": "resources/projects/shattered-light/gameplay/level-03-objective-thesis.jpg",
+            "alt": "Earlier prototype park mission and inventory",
+            "caption": "Earlier thesis capture. Park narrative revision is pending."
+          }
+        ]
+      },
+      "self": {
+        "category": "Interactive Art",
+        "title": "SELF",
+        "date": "Sept 2025 – Nov 2025",
+        "visual": "<img src=\"resources/projects/self/experience-wide.webp\" alt=\"Hands illuminated by the SELF installation projection\">",
+        "role": "Solo Designer & Maker",
+        "tools": "TouchDesigner · Leap Motion · Figma",
+        "focus": "Embodied interaction · Identity · Self-reflection",
+        "story": [
+          "A solo installation using hand gestures, sound, and projected forms to explore private identity and social presentation."
+        ]
+      },
+      "sharehouse": {
+        "category": "Service & UX",
+        "title": "ShareHouse",
+        "date": "July 2025 – Oct 2025",
+        "visual": "<img src=\"resources/projects/sharehouse/hero-image.png\" alt=\"ShareHouse household collaboration app interface\">",
+        "role": "Service & UX Designer",
+        "tools": "Figma",
+        "focus": "Domestic collaboration · Emotional labor",
+        "story": [
+          "An individual household-app concept for planning chores, recording contributions, and discussing responsibilities. NFC check-ins are proposed; no hardware was built."
+        ]
+      },
+      "terranova-walker": {
+        "category": "Product & Hardware",
+        "title": "TerraNova Walker",
+        "date": "Jan 2025 – Apr 2025",
+        "visual": "<img src=\"resources/projects/terranova-walker/robot-hero.png\" alt=\"TerraNova Walker metamorphic spider robot\">",
+        "role": "Structural Design · Modeling · Assembly · Testing",
+        "tools": "Fusion 360 · Figma · Arduino",
+        "focus": "Traversal · State transitions",
+        "story": [
+          "A two-person wheel-leg robot prototype with a folding body, adjustable height, and multiple gaits. I worked on structure, modeling, assembly, and testing."
+        ],
+        "media": [
+          {
+            "src": "resources/projects/terranova-walker/terrain-view-side.png",
+            "alt": "TerraNova Walker side view across rocky terrain",
+            "caption": "Side view · Terrain concept render/composite."
+          },
+          {
+            "src": "resources/projects/terranova-walker/terrain-view-top.png",
+            "alt": "TerraNova Walker top view across rocky terrain",
+            "caption": "Top view · Terrain concept render/composite."
+          },
+          {
+            "src": "resources/projects/terranova-walker/project-poster.png",
+            "alt": "TerraNova Walker project poster",
+            "caption": "Project overview, movement configurations, and prototype development.",
+            "wide": true
+          }
+        ]
+      },
+      "luckin-paw": {
+        "category": "Product & Hardware",
+        "title": "Luckin Paw",
+        "date": "Sept 2024 – Dec 2024",
+        "visual": "<img src=\"resources/projects/luckin-paw/product-overview.png\" alt=\"Luckin Paw children’s oral-care product overview\">",
+        "role": "User Research · Experience Flow · UI Design",
+        "tools": "Fusion 360 · Figma",
+        "focus": "Behavior loop · Children’s experience",
+        "story": [
+          "A five-person children’s oral-care concept with guided brushing screens, a parent app, and a clay form model. I worked on user research, experience flows, and UI."
+        ],
+        "media": [
+          {
+            "src": "resources/projects/luckin-paw/child-interaction-flow.png",
+            "alt": "Luckin Paw child-facing interaction flow",
+            "caption": "Child-facing flow: onboarding, guided brushing, rewards, and character interaction."
+          },
+          {
+            "src": "resources/projects/luckin-paw/app-system.png",
+            "alt": "Luckin Paw mobile app and family service system",
+            "caption": "Family service layer: tutorials, brushing records, progress views, and reward-related features.",
+            "wide": true
+          },
+          {
+            "src": "resources/projects/luckin-paw/project-poster.jpg",
+            "alt": "Luckin Paw project poster",
+            "caption": "Product concept and physical-system presentation."
+          }
+        ],
+        "youtubeId": "oGEhQD9pXHQ",
+        "demoLabel": "Product design demo"
+      },
+      "who-am-i": {
+        "category": "Interactive Design",
+        "title": "Who Am I",
+        "date": "Independent Project",
+        "visual": "🤔",
+        "role": "Interaction Designer",
+        "tools": "Interactive media",
+        "focus": "Identity · Self-perception",
+        "story": [
+          "An introspective interactive-media exploration of personal identity, examining the relationship between internal self-perception and the identities constructed through external representation."
+        ]
+      },
+      "huiju-flower-shop": {
+        "category": "Service & UX",
+        "title": "Huiju Flower Shop",
+        "date": "Mar 2025 – Jun 2025",
+        "visual": "<img src=\"resources/projects/huiju-flower-shop/service-system-map.webp\" alt=\"Huiju proposed service ecosystem\">",
+        "role": "Project Lead · Service Flow & Concept Mapping",
+        "tools": "Figma",
+        "focus": "Floral activities · Community participation",
+        "story": [
+          "A five-person community flower-service concept. I led planning, service-flow design, and the final concept map, and wrote the related paper under Zhen Liu’s supervision."
+        ],
+        "media": [
+          {
+            "src": "resources/projects/huiju-flower-shop/app-interface-flow.webp",
+            "alt": "Huiju mobile interface concept",
+            "caption": "Activity discovery, registration, visit services, and plant-care records.",
+            "wide": true
+          }
+        ]
+      },
+      "echo-wood": {
+        "category": "Interactive Design",
+        "title": "Echo Wood",
+        "date": "Apr 2025 – Jun 2025",
+        "visual": "<img src=\"resources/projects/echo-wood/hero-image.png\" alt=\"Echo Wood interactive installation\">",
+        "demo": "resources/projects/echo-wood/demo.mp4",
+        "demoLabel": "Interactive demo",
+        "demoNote": "Current demo version. English subtitles will be added in a later update.",
+        "role": "Interaction Designer & Developer",
+        "tools": "Python · Figma · Jianying",
+        "focus": "Public interaction · Emotional sharing",
+        "story": [
+          "A five-person installation prototype for revealing and replying to messages through gestures and a QR-linked service demo. I built the Python hand recognition, erasing, and like interactions."
+        ],
+        "youtubeId": "f8-BJFBRETY"
+      },
+      "sleep-pet-manor": {
+        "category": "Game Systems · UI & UX",
+        "title": "Sleep Pet Manor",
+        "date": "Mar 2025 – Apr 2025",
+        "visual": "<img src=\"resources/projects/sleep-pet-manor/interface-overview.webp\" alt=\"Sleep Pet Manor interface mockups\">",
+        "role": "Concept Originator · Producer · Architecture & Prototyping",
+        "tools": "Figma",
+        "focus": "Sleep-goal loop · Collection · Social encouragement",
+        "story": [
+          "A three-person sleep-routine app concept where meeting bedtime goals unlocks animals. I proposed the idea and led architecture and prototyping as producer."
+        ]
+      },
+      "ergonomic-mouse": {
+        "category": "Product & Hardware",
+        "title": "Ergonomic Mouse",
+        "date": "Oct 2024 – Nov 2024",
+        "visual": "<img src=\"resources/projects/ergonomic-mouse/final-axon.webp\" alt=\"Final mouse form from the project report\">",
+        "role": "Testing · Data Collection · 3D Modeling",
+        "tools": "Python · MediaPipe · Fusion 360 · Clay models · Measurement grids",
+        "focus": "Ergonomics · User research · Form evaluation",
+        "story": [
+          "A two-person mouse-form study for women aged 18–25, using hand measurements and clay-model evaluation. I worked on testing, data collection, and 3D modeling."
+        ]
+      },
+      "smart-garment-steamer": {
+        "category": "Product & Hardware",
+        "title": "Smart Garment Steamer",
+        "date": "Apr 2025 – Jun 2025",
+        "visual": "<img src=\"resources/projects/smart-garment-steamer/project-poster.png\" alt=\"Smart Garment Steamer project poster\">",
+        "demo": "resources/projects/smart-garment-steamer/demo.mp4",
+        "demoLabel": "Product render",
+        "demoNote": "Rendered product demonstration.",
+        "role": "Product Designer",
+        "tools": "Arduino · Fusion 360 · Figma",
+        "focus": "Space efficiency · Garment care",
+        "story": [
+          "A two-person vertical garment-care concept, developed through CAD and a small-scale model. I worked on the concept, research, modeling, and physical prototyping."
+        ]
+      },
+      "music-painting-machine": {
+        "category": "Interactive Design",
+        "title": "Music Painting Machine",
+        "date": "Oct 2024 – Jan 2025",
+        "visual": "<img src=\"resources/projects/music-painting-machine/hero-render.png\" alt=\"Music Painting Machine wood prototype render\">",
+        "demo": "resources/projects/music-painting-machine/demo.mp4",
+        "demoLabel": "Prototype demo",
+        "demoNote": "A kinetic drawing machine that turns music into physical visual output.",
+        "role": "Three-person design and technology project",
+        "tools": "Fusion 360 · Arduino · Figma",
+        "focus": "Music visualization · Kinetic drawing · Physical output",
+        "story": [
+          "A three-person drawing-machine project that maps audio energy and musical style onto rotating paper. I worked on the concept, physical modeling, assembly, and Arduino control."
+        ],
+        "media": [
+          {
+            "src": "resources/projects/music-painting-machine/drawing-output-comparison.png",
+            "alt": "Music Painting Machine physical drawing outputs",
+            "caption": "Two physical drawing outcomes produced by the machine from different music inputs.",
+            "wide": true
+          }
+        ]
+      },
+      "ai-literacy-animation": {
+        "category": "Interactive Design",
+        "title": "AI Literacy Animation",
+        "date": "Educational Animation",
+        "visual": "<img src=\"resources/projects/ai-literacy-animation/animation-still-dialogue.png\" alt=\"Animated characters explaining an AI concept\">",
+        "role": "Animation Designer",
+        "tools": "Jianying",
+        "focus": "AI literacy · Beginner education",
+        "story": [
+          "A five-person palace-comedy animation introducing Transformer through a misunderstood request and magical glasses. Created for AI for Beginners and later used in teaching."
+        ],
+        "media": [
+          {
+            "src": "resources/projects/ai-literacy-animation/animation-still-magic-glasses.png",
+            "alt": "Animation still introducing a magic glasses analogy for AI",
+            "caption": "Animation still: using a “magic glasses” analogy to introduce how a system helps interpret language."
+          },
+          {
+            "src": "resources/projects/ai-literacy-animation/animation-still-collective-thought.png",
+            "alt": "Animation still showing multiple characters contributing to understanding",
+            "caption": "Animation still: a visual explanation of collective context and interpretation."
+          },
+          {
+            "src": "resources/projects/ai-literacy-animation/animation-still-dialogue.png",
+            "alt": "Animation still with characters in dialogue",
+            "caption": "Animation still: a narrative scene used to make abstract AI ideas more approachable.",
+            "wide": true
+          }
+        ]
+      },
+      "trick-or-treat": {
+        "category": "Game Design · Tabletop",
+        "title": "Trick or Treat",
+        "date": "USC · Tabletop Game · 2026",
+        "visual": "<img src=\"resources/projects/trick-or-treat/hero-image.png\" alt=\"Trick or Treat title artwork\">",
+        "role": "Team project · Chunyu Ji, Lejie Lin, Peggy Zhu",
+        "tools": "Figma · Paper prototypes · Printed cards",
+        "focus": "4 players · Spatial planning · Player interaction",
+        "story": [
+          "A four-player tabletop game about fitting candy into a 6×6 basket and disrupting opponents with Trick Cards. Co-designed with Lejie Lin and Peggy Zhu."
+        ],
+        "media": [
+          {
+            "src": "resources/projects/trick-or-treat/playtest-session.png",
+            "alt": "Trick or Treat tabletop playtest",
+            "caption": "Playtest setup with four basket boards and shared card decks.",
+            "wide": true
+          },
+          {
+            "src": "resources/projects/trick-or-treat/rules-v4-page-01.png",
+            "alt": "Trick or Treat components and setup rules",
+            "caption": "Components, Trick Card effects, and setup.",
+            "wide": true
+          },
+          {
+            "src": "resources/projects/trick-or-treat/rules-v4-page-02.png",
+            "alt": "Trick or Treat turn sequence and scoring",
+            "caption": "Turn structure, spatial placement, scoring, and end conditions.",
+            "wide": true
+          }
+        ]
+      },
+      "battlefield-3036": {
+        "category": "Game Design · Tabletop",
+        "title": "Battlefield 3036",
+        "date": "USC · Tabletop Game · 2026",
+        "visual": "<img src=\"resources/projects/battlefield-3036/cover-wide-1280.webp\" alt=\"Battlefield 3036 desert tank cover artwork\">",
+        "role": "Co-designer & rules editor",
+        "tools": "Figma · Adobe Photoshop · Paper prototypes · Printed cards",
+        "focus": "Risk-taking · Tactical interaction · Survival race",
+        "story": [
+          "A tabletop escape race through hidden mines. Co-designed with Xinrui Wang and Emily Cai; rules co-edited with Xinrui Wang."
+        ],
+        "media": [
+          {
+            "src": "resources/projects/battlefield-3036/rules-reference-02.webp",
+            "alt": "Battlefield 3036 gameplay rules",
+            "caption": "Detailed gameplay reference and action rules.",
+            "wide": true
+          }
+        ]
+      },
+      "a-way-to-you": {
+        "category": "Game Design · Exploration",
+        "title": "A Way to You",
+        "date": "Solo Course Project · 3 weeks · 2026",
+        "visual": "",
+        "youtubeId": "Y_OGXDYPicM",
+        "demoLabel": "Gameplay walkthrough",
+        "demoNote": "Gameplay from the three-week course prototype. Headphones recommended.",
+        "role": "Solo Designer & Developer · Game & Level Design",
+        "tools": "Unity · C#",
+        "focus": "Sound-guided exploration · Spatial memory · Environmental storytelling",
+        "story": [
+          "A solo three-week exploration prototype where sound and fading echoes guide the player to a friend, then to a route they can both use."
+        ],
+        "media": [
+          {
+            "src": "resources/projects/a-way-to-you/gameplay-tactile-path.webp",
+            "alt": "White echo outlines reveal tactile paving in the dark street",
+            "caption": "Probe the ground to read the tactile path and nearby geometry."
+          },
+          {
+            "src": "resources/projects/a-way-to-you/gameplay-street-obstacles.webp",
+            "alt": "A shopping cart appears in white contours beside the sidewalk",
+            "caption": "Everyday street objects become obstacles to identify and navigate around."
+          },
+          {
+            "src": "resources/projects/a-way-to-you/gameplay-meeting-friend.webp",
+            "alt": "A friend in a wheelchair explains that the restaurant step blocks their way",
+            "caption": "At the destination, finding your friend becomes finding a route you can share."
+          },
+          {
+            "src": "resources/projects/a-way-to-you/gameplay-ramp-discovery.webp",
+            "alt": "An echo reveals the sloping ramp and handrails beside the restaurant",
+            "caption": "Probe the ramp and approach it before returning to the friend."
+          }
+        ]
+      },
+      "doorcom": {
+        "category": "Game Design · Spatial Puzzles",
+        "title": "Doorcom",
+        "date": "Collaborative Unity Prototype · In Development · 2026",
+        "visual": "",
+        "role": "Game Concept & Level Designer · Unity Developer",
+        "tools": "Unity · C#",
+        "focus": "Portal exploration · Social media · Branching endings",
+        "story": [
+          "A two-person first-person puzzle game inspired by an endless feed. Five stages return the player to a changing hub before a choice to stay or disconnect."
+        ]
+      }
     };
-    projects['trick-or-treat'] = {
-      category:'Game Design · Tabletop', title:'Trick or Treat', date:'USC · Tabletop Game · 2026',
-      visual:'<img src="resources/projects/trick-or-treat/hero-image.png" alt="Trick or Treat title artwork">',
-      role:'Team project · Chunyu Ji, Lejie Lin, Peggy Zhu', tools:'Physical prototyping · Rule design · Playtesting', focus:'4 players · Spatial planning · Player interaction',
-      story:[
-        '<strong>Overview.</strong> A competitive Halloween tabletop game where four players collect candies, fit cards into a 6×6 basket, and connect matching candy types to score. Limited space makes each placement a trade-off between immediate points and room for future cards.',
-        '<strong>Core decisions.</strong> Each turn starts with a choice between drawing a Treat Card or a Trick Card. Treat Cards can rotate and layer without covering other candies. Trick Cards let players rearrange, steal, or remove treats, making opponents part of the spatial puzzle.',
-        '<strong>Iteration.</strong> The team moved from cooperative candy collection to individual competition with basket boards. Early tests led to layering and expanded Trick Card effects. To address slow pacing and imbalance, the team reduced Treat Cards from 48 to 39 and capped Trick Cards in hand at three.',
-        '<strong>Playtesting.</strong> Players initially avoided Trick Cards and focused on their own boards. Giving each player a starting Trick Card and revising its effects encouraged interaction. The presentation records a shift from monotonous solo play toward a more challenging social experience.',
-        '<strong>Credits.</strong> Designed by Chunyu Ji, Lejie Lin, and Peggy Zhu. The team presentation documents AI-assisted artwork with manual Photoshop corrections for print.'
-      ],
-      media:[{src:'resources/projects/trick-or-treat/playtest-session.png',alt:'Trick or Treat tabletop playtest',caption:'Playtest setup with four basket boards and shared card decks.',wide:true},{src:'resources/projects/trick-or-treat/rules-v4-page-01.png',alt:'Trick or Treat components and setup rules',caption:'Components, Trick Card effects, and setup.',wide:true},{src:'resources/projects/trick-or-treat/rules-v4-page-02.png',alt:'Trick or Treat turn sequence and scoring',caption:'Turn structure, spatial placement, scoring, and end conditions.',wide:true}]
-    };
-    projects['battlefield-3036'] = {
-      category:'Game Design · Tabletop', title:'Battlefield 3036', date:'USC · Tabletop Game · 2026',
-      visual:'<img src="resources/projects/battlefield-3036/cover-wide-1280.webp" alt="Battlefield 3036 desert tank cover artwork">',
-      role:'Co-designer & rules editor', tools:'Physical prototyping · Rule design · Playtesting', focus:'Risk-taking · Tactical interaction · Survival race',
-      story:[
-        '<strong>Overview.</strong> Tank crews from competing factions race to escape a battlefield filled with hidden directional mines. The first player to escape wins, while losing all health eliminates a tank. The last surviving player can also win.',
-        '<strong>Core tension.</strong> Players balance targeting opponents with protecting their own tank. Detonate, Shield, Stealth, and Grappling Hook cards interact with a route containing regular and special terrain, creating opportunities for reversals and temporary alliances.',
-        '<strong>Iteration.</strong> Early playtests ended too quickly and offered too little strategy. The team expanded the route with more regular and special tiles and added Stealth and Grappling Hook cards to broaden the available choices.',
-        '<strong>Design learning.</strong> The team identified the need to encourage communication explicitly, reduce excessive randomness, and consider the experience of players in different game states.',
-        '<strong>Credits.</strong> Game design: Chunyu Ji, Xinrui Wang, and Emily Cai. Rules editing: Chunyu Ji and Xinrui Wang. Graphic design: Emily Cai. The rule sheet credits ChatGPT for illustration.'
-      ],
-      media:[{src:'resources/projects/battlefield-3036/rules-reference-02.webp',alt:'Battlefield 3036 gameplay rules',caption:'Detailed gameplay reference and action rules.',wide:true}]
-    };
-    projects['a-way-to-you'] = {
-      category:'Game Design · Exploration', title:'A Way to You', date:'Solo Course Project · 3 weeks · 2026',
-      visual:'',
-      youtubeId:'Y_OGXDYPicM',
-      demoLabel:'Gameplay walkthrough', demoNote:'Gameplay from the three-week course prototype. Headphones recommended.',
-      role:'Solo Designer & Developer · Game & Level Design', tools:'Unity · C#', focus:'Sound-guided exploration · Spatial memory · Environmental storytelling',
-      story:[
-        '<strong>Overview.</strong> A solo, three-week course prototype made in 2026. Cross a city block with limited vision to meet a friend at a pizza restaurant, using sound and fading echo outlines to make sense of the street.',
-        '<strong>Core loop: listen, probe, remember, move.</strong> Probe nearby surfaces to send out an echo and reveal white contours against a dark scene. Those clear edges gradually fade into a dim, blurred spatial memory, helping you orient yourself as you choose where to move next.',
-        '<strong>Level design.</strong> Tactile paving provides a route through the street, while shopping carts, parked scooters, and outdoor seating make everyday spaces harder to navigate. The changing visibility of each obstacle makes probing and remembering the surroundings part of traversal.',
-        '<strong>A way for both of us.</strong> Reaching your friend changes the goal: their wheelchair cannot pass the restaurant\'s front step. Find a side ramp, confirm the route, and return to your friend so you can continue together. The ending connects the navigation mechanic to a shared need for access.'
-      ],
-      media:[
-        {src:'resources/projects/a-way-to-you/gameplay-tactile-path.webp',alt:'White echo outlines reveal tactile paving in the dark street',caption:'Probe the ground to read the tactile path and nearby geometry.'},
-        {src:'resources/projects/a-way-to-you/gameplay-street-obstacles.webp',alt:'A shopping cart appears in white contours beside the sidewalk',caption:'Everyday street objects become obstacles to identify and navigate around.'},
-        {src:'resources/projects/a-way-to-you/gameplay-meeting-friend.webp',alt:'A friend in a wheelchair explains that the restaurant step blocks their way',caption:'At the destination, finding your friend becomes finding a route you can share.'},
-        {src:'resources/projects/a-way-to-you/gameplay-ramp-discovery.webp',alt:'An echo reveals the sloping ramp and handrails beside the restaurant',caption:'Probe the ramp and approach it before returning to the friend.'}
-      ]
-    };
-    projects['doorcom'] = {
-      category:'Game Design · Spatial Puzzles', title:'Doorcom', date:'Collaborative Unity Prototype · In Development · 2026',
-      visual:'', role:'Game Concept & Level Designer · Unity Developer', tools:'Unity · C#', focus:'Portal exploration · Social media · Branching endings',
-      story:['A surreal first-person prototype that turns a social media feed into a sequence of rooms, with five themed stages and a final choice to disconnect.']
-    };
-    projects['echo-wood'].youtubeId = 'f8-BJFBRETY';
-    projects['luckin-paw'].youtubeId = 'oGEhQD9pXHQ';
-    projects['luckin-paw'].demoLabel = 'Product design demo';
     const order = Object.keys(projects);
     const slug = new URLSearchParams(location.search).get('project') || 'shattered-light';
     const project = projects[slug];
@@ -267,7 +561,12 @@
   <script src="resources/tabletop-components.js"></script>
   <script src="resources/luckin-paw-case.js"></script>
   <script src="resources/garment-steamer-case.js"></script>
+  <script src="resources/trust-me-be-happy-case.js"></script>
   <script src="resources/project-toolsets.js"></script>
   <script src="resources/project-navigation.js"></script>
+  <!-- Chinese translations and language switch retained for later.
+  <script src="resources/locale-zh.js"></script>
+  <script src="resources/localization.js"></script>
+  -->
 </body>
 </html>

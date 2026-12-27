@@ -1,0 +1,31 @@
+.language-toggle {
+  flex: 0 0 auto;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 6px 9px;
+  border: 1px solid var(--border, #cfcfc2);
+  border-radius: 3px;
+  background: transparent;
+  color: var(--text, inherit);
+  font: 600 13px/1.2 ui-monospace, monospace;
+  cursor: pointer;
+}
+.language-toggle:hover { color: var(--accent); border-color: var(--accent); }
+.language-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.detail-actions { display:flex; align-items:center; gap:10px; }
+html[lang="zh-CN"] body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+html[lang="zh-CN"] h1,
+html[lang="zh-CN"] h2,
+html[lang="zh-CN"] h3 { letter-spacing: .015em; }
+html[lang="zh-CN"] .hero h1 { letter-spacing: .025em; }
+html[lang="zh-CN"] #changingRole { min-width: 9em; }
+html[lang="zh-CN"] .role-prefix { margin-right: .1em; }
+html[lang="zh-CN"] p { line-height: 1.8; }
+@media (max-width:600px) {
+  .nav-actions { gap:8px; }
+  .language-toggle { padding:6px; }
+  html[lang="zh-CN"] .role-prefix { display:inline; }
+  html[lang="zh-CN"] #changingRole { min-width:0; }
+  html[lang="zh-CN"] main.wrap h1 { font-size:clamp(2rem,10vw,3.75rem); letter-spacing:-.035em; }
+  .detail-actions { gap:6px; }
+}

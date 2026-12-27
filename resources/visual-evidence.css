@@ -1,0 +1,14 @@
+/* Real project evidence takes the place of repeated descriptive text. */
+.visual-evidence-grid { display:grid;gap:clamp(1rem,2.5vw,2rem);margin:1.5rem 0 2rem;align-items:start; }
+.visual-evidence-three { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.visual-evidence-panel { min-width:0;margin:0;border:1px solid var(--border);background:var(--surface);border-radius:4px;overflow:hidden; }
+.visual-evidence-panel svg { display:block;width:100%;height:auto;background:#fff; }
+.visual-evidence-panel figcaption { padding:.8rem 1rem;color:var(--muted);font-size:.85rem;line-height:1.65; }
+.visual-evidence-panel figcaption strong,.visual-evidence-panel figcaption span { display:block; }
+.visual-evidence-panel figcaption strong { color:var(--text); }
+.visual-evidence-wide { width:100%;max-width:960px;margin:1.5rem auto;min-width:0; }
+.music-painting-case #physical-design>.visual-evidence-wide { max-width:620px; }
+.self-case .visual-evidence-wide { max-width:900px; }
+.away-loop li { min-width:0; }
+@media(max-width:900px) { .visual-evidence-three { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:600px) { .visual-evidence-three { grid-template-columns:1fr; }.visual-evidence-panel { width:100%;max-width:520px;justify-self:center; } }

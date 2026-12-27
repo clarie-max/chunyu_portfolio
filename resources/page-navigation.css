@@ -42,12 +42,12 @@ body[data-page="about"] section { min-height:0; }
 .personal-photo figcaption { font-family:monospace; font-size:.6rem; color:var(--muted); letter-spacing:.08em; margin-top:15px; }
 .everyday-section,.favorite-games { max-width:1520px; margin:auto; padding:60px var(--content-gutter,6vw); }
 .everyday-section h2,.favorite-games h2 { font-size:clamp(2rem,3vw,3rem); line-height:1.2; margin-bottom:25px; }
-.interest-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:24px; }
-.interest-card { padding:30px; border:1px solid var(--border); background:var(--surface); border-radius:8px 8px 0 8px; }
+.interest-grid { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:24px; }
+.interest-card { padding:30px; border:1px solid var(--border); background:var(--surface); border-radius:8px 8px 0 8px; text-align:center; }
 .interest-card>span { font-size:.8rem; color:var(--accent); font-family:monospace; }
 .interest-card h3 { margin-top:25px; font-size:1.65rem; }
 .interest-card p { color:var(--muted); margin-top:14px; line-height:1.6; }
-.interest-card .interest-mark { display:block; font-size:2.8rem; color:var(--accent); margin:20px 0; }
+.interest-card .interest-mark { display:block; font-size:2.8rem; color:var(--accent); margin:20px 0; text-align:center; }
 .games-intro { color:var(--muted); line-height:1.7; max-width:650px; }
 .games-pending { margin-top:25px; padding:24px 0; border-top:1px solid var(--border); border-bottom:1px solid var(--border); color:var(--muted); }
 body[data-page="about"] #contact .contact-links { gap:16px; }
@@ -83,6 +83,9 @@ body[data-page="about"] #contact .contact-link:hover {
 .awards-item.awards-open { overflow:visible; z-index:3; transform:none; }
 .awards-item.awards-open>h3,.awards-item.awards-open>p { opacity:0; }
 .awards-item.awards-open .awards-detail { inset:auto 0 0 auto; width:118%; height:auto; max-height:75vh; overflow-y:auto; opacity:1; pointer-events:auto; transform:none; padding:1rem 1.2rem; background:var(--surface); border:1px solid var(--border); border-left:3px solid var(--accent); border-radius:12px 12px 0 12px; box-shadow:var(--shadow); }
+@media (max-width:1250px) {
+ .interest-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
 @media (max-width:1100px) {
  .interest-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
 }

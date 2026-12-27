@@ -246,6 +246,7 @@ body[data-page="projects"] #nav { backdrop-filter:none; background:var(--page); 
 .card-corner::after { width:3px; height:28px; }
 .level-card:is(:hover,:focus-within) .card-corner::before { transform:scaleX(1.8); }
 .level-card:is(:hover,:focus-within) .card-corner::after { transform:scaleY(1.8); }
+.projects-grid .project-card[data-project="trust-me-be-happy"] { order:-31; }
 .projects-grid .project-card[data-project="doorcom"] { order:-30; }
 .projects-grid .project-card[data-project="a-way-to-you"] { order:-29; }
 .projects-grid .project-card[data-project="shattered-light"] { order:-28; }
