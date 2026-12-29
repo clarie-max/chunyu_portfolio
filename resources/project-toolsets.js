@@ -90,13 +90,15 @@
     div.append(heading,list);
     return div;
   };
-  if (data.tools.length) section.append(group('Software & Tools',data.tools));
+  if (data.tools.length) section.append(group('Tools',data.tools));
   section.append(group('Skills',data.skills));
   if (!data.tools.length) section.classList.add('project-toolset-skills-only');
   if (data.note) { const note = document.createElement('p'); note.className = 'project-toolset-note'; note.textContent = data.note; section.append(note); }
   // Dedicated pages are rendered synchronously by their case scripts before this shared component.
   const navigation = main.querySelector('nav');
-  if (navigation) navigation.before(section);
+  const slot = main.querySelector('[data-project-toolset-slot]');
+  if (slot) slot.replaceWith(section);
+  else if (navigation) navigation.before(section);
   else document.getElementById('date')?.after(section);
   // Existing fact rows may mix tools with methods or list a team member's implementation tools.
   // The shared block is the authoritative tool list; leave role, format, and design-focus rows intact.

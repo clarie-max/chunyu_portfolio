@@ -45,7 +45,7 @@
     if(!valid || String(window.getSelection()))return;
     const next=current+(dx<0?1:-1);
     if(next<0 || next>=pages.length)return;
-    document.querySelector(`.page-steps a[href="${pages[next]}"]`).click();
+    document.querySelector(`#nav .nav-links a[data-page-link="${['home','projects','about'][next]}"]`)?.click();
   },{passive:true});
   document.addEventListener('touchcancel',()=>touch=null,{passive:true});
 })();

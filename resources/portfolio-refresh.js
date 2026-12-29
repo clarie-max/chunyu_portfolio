@@ -19,16 +19,6 @@
     corner.className = 'card-corner';
     corner.setAttribute('aria-hidden', 'true');
     card.append(shell, corner);
-    const link = card.querySelector('.project-open-label');
-    if (link) {
-      const label = document.createElement('span');
-      label.textContent = 'Explore project';
-      const arrow = document.createElement('span');
-      arrow.className = 'card-link-arrow';
-      arrow.textContent = '↗';
-      arrow.setAttribute('aria-hidden', 'true');
-      link.replaceChildren(label, arrow);
-    }
   });
   // Reserve the tallest category's text height at every screen width.
   const introCopy = section?.querySelector('.discipline-intro > div');

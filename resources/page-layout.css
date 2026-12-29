@@ -1,0 +1,84 @@
+/* Consistent page rhythm; the journal keeps its own photographic compositions. */
+body:is([data-page="projects"],[data-page="about"]) {
+  --layout-width:1240px;
+  --layout-gutter:clamp(24px,4vw,64px);
+  --layout-header:69px;
+  --layout-intro-gap:clamp(32px,4vw,64px);
+  --layout-section-gap:clamp(64px,7vw,104px);
+  --content-gutter:var(--layout-gutter);
+}
+html:has(body:is([data-page="projects"],[data-page="about"])) { scroll-padding-top:104px; }
+body[data-page="projects"] #projects {
+  min-height:0;padding:calc(var(--layout-header) + var(--layout-intro-gap)) var(--layout-gutter) var(--layout-section-gap);
+}
+body[data-page="projects"] #projects>.section-title {
+  width:100%;max-width:var(--layout-width);padding:0;border:0;margin:0 auto 40px;
+  font-size:clamp(40px,5vw,64px);line-height:1.1;letter-spacing:-.045em;text-align:left;
+}
+body[data-page="projects"] #projects>.section-title::before,
+body[data-page="projects"] #projects>.section-title::after { content:none; }
+body[data-page="projects"] :is(.projects-grid,.discipline-intro,.projects-filter) { width:100%;max-width:var(--layout-width);margin-inline:auto; }
+body[data-page="projects"] .discipline-intro { align-items:center;gap:24px;margin-block:0 32px;padding:24px 0;border-block:1px solid var(--border); }
+body[data-page="projects"] .discipline-index { font-size:clamp(48px,6vw,72px); }
+body[data-page="projects"] .discipline-intro h3 { font-size:clamp(24px,2.5vw,32px);line-height:1.25;margin:0 0 8px; }
+body[data-page="projects"] .discipline-intro p { font-size:1rem;line-height:1.6; }
+body[data-page="projects"] .projects-filter { gap:8px;margin-block:0 24px; }
+body[data-page="projects"] .filter-btn { display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:44px;padding:10px 14px;font-size:.8125rem;line-height:1.5; }
+body[data-page="projects"] .projects-grid { gap:24px; }
+body[data-page="projects"] .level-card .project-content { padding:24px; }
+body[data-page="projects"] .level-card .project-content h3 { margin-bottom:8px;line-height:1.25; }
+body[data-page="projects"] .level-card .project-content .date { margin-bottom:12px;line-height:1.5; }
+body[data-page="projects"] .level-card .card-summary { line-height:1.65; }
+body[data-page="projects"] .level-card .project-tags { gap:6px;margin:16px 0 0; }
+body[data-page="about"] :is(.personal-intro,.everyday-section,#contact) {
+  width:100%;max-width:calc(var(--layout-width) + 2 * var(--layout-gutter));margin-inline:auto;padding-inline:var(--layout-gutter);
+}
+body[data-page="about"] .personal-intro {
+  min-height:0;padding-top:calc(var(--layout-header) + var(--layout-intro-gap));padding-bottom:var(--layout-section-gap);
+  gap:clamp(32px,5vw,64px);align-items:center;
+}
+body[data-page="about"] .personal-copy h1 { margin-bottom:0; }
+body[data-page="about"] .text-link { display:inline-flex;align-items:center;min-height:44px;margin-top:0;padding-block:10px; }
+body[data-page="about"] .journal-portrait { padding-block:16px; }
+body[data-page="about"] .everyday-section { padding-top:0;padding-bottom:0;scroll-margin-top:0; }
+body[data-page="about"] .everyday-section h2 { margin-bottom:clamp(40px,5vw,64px); }
+body[data-page="about"] .journal-spread { row-gap:clamp(48px,6vw,80px); }
+body[data-page="about"] #contact {
+  min-height:0;padding-block:var(--layout-section-gap) clamp(48px,6vw,80px);border-top:0;scroll-margin-top:0;
+}
+body[data-page="about"] #contact>.section-title {
+  width:100%;padding:0;border:0;margin:0 0 24px;text-align:center;
+  font-size:clamp(36px,4.2vw,56px);line-height:1.1;letter-spacing:-.045em;
+}
+body[data-page="about"] #contact>.section-title::before,
+body[data-page="about"] #contact>.section-title::after { content:none; }
+body[data-page="about"] .contact-content { max-width:none;margin:0;text-align:center; }
+body[data-page="about"] #contact .contact-content>p { max-width:none;margin:0 auto;line-height:1.75;text-wrap:pretty; }
+body[data-page="about"] #contact .contact-links { justify-content:center;gap:32px 16px;margin-top:28px;padding-bottom:32px; }
+body[data-page="about"] #contact .contact-link { min-height:52px;padding:14px 20px;line-height:1.5; }
+body:is([data-page="projects"],[data-page="about"]) .page-turner {
+  width:calc(100% - 2 * var(--layout-gutter));max-width:var(--layout-width);margin-inline:auto;padding-block:28px;gap:20px;
+}
+@media(max-width:1000px) {
+  body[data-page="projects"] .projects-grid { gap:20px; }
+  body[data-page="projects"] .level-card .project-content { padding:20px; }
+}
+@media(max-width:680px) {
+  body[data-page="about"] .personal-intro { gap:32px; }
+  body[data-page="about"] .journal-spread { row-gap:56px; }
+}
+@media(max-width:600px) {
+  body:is([data-page="projects"],[data-page="about"]) { --layout-header:117px; }
+  html:has(body:is([data-page="projects"],[data-page="about"])) { scroll-padding-top:140px; }
+  body[data-page="projects"] #projects>.section-title { margin-bottom:28px; }
+  body[data-page="projects"] .discipline-intro { gap:16px;padding-block:20px;margin-bottom:24px; }
+  body[data-page="projects"] .discipline-index { font-size:48px; }
+  body[data-page="projects"] .discipline-intro h3 { font-size:24px; }
+  body[data-page="projects"] .projects-filter { flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;margin-bottom:24px;padding-bottom:8px; }
+  body[data-page="projects"] .filter-btn { flex:0 0 auto;white-space:nowrap;padding:10px 12px;font-size:.75rem; }
+  body[data-page="projects"] .filter-btn:focus-visible { outline-offset:-3px; }
+  body[data-page="projects"] .projects-grid { row-gap:24px; }
+  body[data-page="about"] #contact .contact-links { display:grid;grid-template-columns:minmax(0,1fr);gap:32px;max-width:360px;margin-inline:auto; }
+  body[data-page="about"] #contact .contact-link { min-width:0;width:100%;justify-content:center;padding-inline:16px;font-size:.875rem; }
+  body[data-page="about"] #contact .contact-link>span:not(.copy-feedback) { overflow-wrap:anywhere; }
+}

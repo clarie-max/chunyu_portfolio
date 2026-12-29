@@ -53,7 +53,7 @@
       requestAnimationFrame(() => requestAnimationFrame(() => {
         scrollTo({ left: saved.x || 0, top: saved.y || 0, behavior: 'instant' });
         const card = [...document.querySelectorAll('.project-card')].find(item => item.dataset.project === saved.project);
-        card?.querySelector('.project-open-label')?.focus({ preventScroll: true });
+        card?.querySelector('.project-title-link')?.focus({ preventScroll: true });
       }));
     };
     addEventListener('pageshow', restore);

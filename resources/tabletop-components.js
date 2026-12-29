@@ -20,10 +20,10 @@
   section.className = 'tt-section tc-section';
   section.setAttribute('aria-labelledby','tcTitle');
   section.innerHTML = treat ? `
-    <h2 id="tcTitle">Component</h2>
+    <h2 id="tcTitle">Components</h2>
     <div class="tc-component-layout"><div class="tc-fans">${fan('Top-Select',[[2,'Chocolate'],[4,'Hard Candy'],[6,'Marshmallow']])}${fan('Treat',Array.from({length:9},(_,i)=>[10+i,`Treat layout ${String(i+1).padStart(2,'0')}`]),true)}${fan('Trick',[[1,'Change'],[7,'Reset'],[9,'Steal']])}</div>
     <figure class="tc-basket"><img src="${base}/00-420.webp" srcset="${base}/00-420.webp 420w, ${base}/00-1000.webp 1000w" sizes="(max-width:600px) 45vw, (max-width:999px) 220px, 340px" alt="Pumpkin basket board with a 6 by 6 grid" width="1000" height="1000" loading="lazy" decoding="async"><figcaption>Basket</figcaption></figure></div>` : `
-    <h2 id="tcTitle">Component</h2>
+    <h2 id="tcTitle">Components</h2>
     <div class="tc-component-layout"><div class="tc-fans">${fan('Action Cards',[[8,'Detonate 1'],[9,'Detonate 2'],[10,'Detonate 3'],[11,'Shield'],[18,'Grappling Hook'],[21,'Stealth']])}<div class="tc-fan-group"><div class="bf-component-terrain">${still(15,'Regular terrain',true)}${still(1,'Ambush terrain',true)}${still(12,'Airstrike terrain',true)}${still(13,'Barbed-wire terrain',true)}${still(14,'Maintenance terrain',true)}</div><h3>Terrain</h3></div><div class="tc-fan-group"><div class="bf-component-mines">${still(0,'Blank mine tile')}${still(2,'Tile with a mine')}</div><h3>Mines</h3></div><div class="tc-fan-group"><div class="bf-component-health"><img src="${base}/23-420.webp" alt="Three-heart health marker" width="420" height="280" loading="lazy" decoding="async"></div><h3>Health</h3></div></div></div>`;
   main.querySelector('#design-decisions')?.before(section);
   if (section.querySelector('.tc-fan-card')) {

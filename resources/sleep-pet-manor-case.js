@@ -20,17 +20,17 @@
       ${figure('sleep-cycle','Bedtime and animal-adoption interface sequence',1279,637,'Bedtime, wake-up, and adoption screens.')}
     </section>
 
-    <section class="sp-section" id="progression" aria-labelledby="spProgressTitle"><h2 id="spProgressTitle">A routine becomes a collection.</h2>
+    <section class="sp-section" id="progression" aria-labelledby="spProgressTitle"><h2 id="spProgressTitle">Building the collection</h2>
       <div class="sp-feature"><div class="sp-prose"><h3>Animal collection</h3><ul><li><strong>Manor:</strong> adopted animals appear in a shared home view.</li><li><strong>Collection:</strong> unlocked animals and silhouettes show what has been found and what remains.</li><li><strong>Animal details:</strong> profiles add information and context to each collection entry.</li></ul></div>${figure('pet-collection','Animal collection and profile mockups',1280,630,'Animal collection and profiles.')}</div>
       <div class="sp-feature"><div class="sp-prose"><h3>Sleep journal</h3><p>Daily, weekly, and monthly views connect sleep records with adopted animals.</p><p>Sleep ratings are illustrative; the measurement method remains to be defined.</p></div>${figure('sleep-log','Daily weekly and monthly sleep-log mockups',1000,595,'Daily, weekly, and monthly journal views.')}</div>
     </section>
 
     <section class="sp-section" id="social-design" aria-labelledby="spSocialTitle"><h2 id="spSocialTitle">Friends and team goals</h2><p class="sp-section-lede">Visit friends, send encouragement, and work toward rare-animal rewards together.</p>
       ${figure('team-goals','Team creation and shared animal-goal mockups',1279,623,'Team flow · Find or create a group, set a goal, and view collective progress.')}
-      <details class="sp-reference"><summary>View friend and manor-visit screens <span aria-hidden="true">＋</span></summary>${figure('friends','Friend list and manor-visit mockups',1000,588,'Friends · Profile cards, manor visits, and adding a friend.')}</details>
+      <details class="sp-reference"><summary>Friends and manor visits <span aria-hidden="true">＋</span></summary>${figure('friends','Friend list and manor-visit mockups',1000,588,'Friends · Profile cards, manor visits, and adding a friend.')}</details>
     </section>
 
-    <section class="sp-section" id="architecture" aria-labelledby="spArchitectureTitle"><h2 id="spArchitectureTitle">Architecture and wireframes</h2><p class="sp-section-lede">I organized the app around the sleep session, with five supporting areas: journal, collection, friends, teams, and settings.</p>
+    <section class="sp-section" id="architecture" aria-labelledby="spArchitectureTitle"><h2 id="spArchitectureTitle">App structure and wireframes</h2><p class="sp-section-lede">I organized the app around the sleep session, with five supporting areas: journal, collection, friends, teams, and settings.</p>
       ${figure('wireframes','Low-fidelity mobile wireframes',1400,571,'Low-fidelity screens from the design boards · Lists, cards, dialogs, and session states.')}
       
     </section>

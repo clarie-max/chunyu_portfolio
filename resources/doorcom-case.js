@@ -26,10 +26,10 @@
       <strong>My contribution</strong>
       <ul><li>Overall game concept and level design.</li><li>Portal design and material programming.</li><li>Code for two stages and the game menu.</li></ul>
     </div>
-    <nav class="dc-nav" aria-label="On this project page"><a href="#doorcom-about">About the game</a><a href="#doorcom-loop">Gameplay</a><a href="#doorcom-stages">Level design</a><a href="#doorcom-endings">Ending</a><a href="#doorcom-demo">Watch gameplay ↗</a></nav>
+    <nav class="dc-nav" aria-label="On this project page"><a href="#doorcom-about">About the game</a><a href="#doorcom-loop">Gameplay</a><a href="#doorcom-stages">Level design</a><a href="#doorcom-endings">Ending</a><a href="#doorcom-demo">Video</a></nav>
     <figure class="dc-demo" id="doorcom-demo">
       <iframe src="https://www.youtube-nocookie.com/embed/_B7o-G5e18o" title="Doorcom — gameplay demo" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
-      <figcaption>Doorcom · Gameplay demo · <a href="https://youtu.be/_B7o-G5e18o" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></figcaption>
+      <figcaption><a href="https://youtu.be/_B7o-G5e18o" target="_blank" rel="noopener noreferrer">YouTube</a></figcaption>
     </figure>
     <section class="dc-section" id="doorcom-about" aria-labelledby="dcAboutTitle">
 

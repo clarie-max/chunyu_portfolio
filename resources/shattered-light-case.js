@@ -72,7 +72,7 @@
           <a class="sl-image-link" href="${assets}/gameplay/level-02-dialogue-thesis.jpg" target="_blank" rel="noopener" aria-label="Open the bedroom dialogue screenshot at full size">
             <img src="${assets}/gameplay/level-02-dialogue-thesis.jpg" alt="Dialogue choices after missing a hike range from self-blame to deciding to catch up with friends" width="1068" height="599" loading="lazy" decoding="async">
           </a>
-          <figcaption>Bedroom · Thesis version. <a href="${assets}/gameplay/level-02-dialogue-thesis.jpg" target="_blank" rel="noopener">View full size ↗</a></figcaption>
+          <figcaption>Bedroom · Thesis version.</figcaption>
         </figure>
         <div class="sl-prose">
           
@@ -87,7 +87,7 @@
           <a class="sl-image-link" href="${assets}/gameplay/level-03-objective-thesis.jpg" target="_blank" rel="noopener" aria-label="Open the park objective screenshot at full size">
             <img src="${assets}/gameplay/level-03-objective-thesis.jpg" alt="A forest scene with an inventory and a mission to help a friend find a key and collect nearby objects" width="1251" height="704" loading="lazy" decoding="async">
           </a>
-          <figcaption>Park · Thesis version. <a href="${assets}/gameplay/level-03-objective-thesis.jpg" target="_blank" rel="noopener">View full size ↗</a></figcaption>
+          <figcaption>Park · Thesis version.</figcaption>
         </figure>
         <div class="sl-prose">
           
@@ -101,7 +101,7 @@
 
     <section class="sl-section" id="research-testing" aria-labelledby="researchTitle">
       
-      <h2 id="researchTitle">Research and thesis evaluation</h2>
+      <h2 id="researchTitle">Research and evaluation</h2>
       <div class="sl-research-grid">
         <div class="sl-prose">
           <h3>Before development</h3>
@@ -109,7 +109,7 @@
           
         </div>
         <div class="sl-prose">
-          <h3>Earlier prototype evaluation</h3>
+          <h3>Earlier prototype results</h3>
           <p><strong>13 students</strong> evaluated the thesis build through gameplay, questionnaires, a CBT knowledge test before and after play, and interviews.</p>
           
         </div>
@@ -124,7 +124,7 @@
     <section class="sl-section" id="reflection" aria-labelledby="reflectionTitle">
 
       <h2 id="reflectionTitle">Revising the remaining chapters</h2>
-      <p class="sl-section-lede">The bedroom dialogue still steers players toward a preferred answer. It needs the same flexibility as the revised school chapter, where admitting nervousness or choosing a different preparation can change the exchange without blocking progress.</p>
+      <p class="sl-section-lede">The bedroom dialogue still favors one answer. Like the revised school chapter, it should let players express anxiety or prepare differently without blocking progress.</p>
     </section>
 
     <div class="bottom-nav"><a class="back" href="projects.html">← Back to Game Design</a><a class="back" href="#overview">Back to top ↑</a></div>

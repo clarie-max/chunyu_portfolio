@@ -34,12 +34,12 @@
     </section>
 
     <section class="tt-section" id="design-decisions" aria-labelledby="ttDesignTitle">
-      <h2 id="ttDesignTitle">Early design changes</h2>
+      <h2 id="ttDesignTitle">Design changes</h2>
       <ul class="tt-decisions"><li><h3>Give each player a basket</h3><p>Cooperative collecting became a spatial contest on individual boards.</p></li><li><h3>Make placement flexible</h3><p>Layering made more placements possible without losing useful connections.</p></li><li><h3>Make tricks part of the game</h3><p>Trick Cards let players interfere with each other’s layouts.</p></li></ul>
     </section>
 
     <section class="tt-section" id="playtesting" aria-labelledby="ttPlaytestTitle">
-      <h2 id="ttPlaytestTitle">What changed after playtesting</h2>
+      <h2 id="ttPlaytestTitle">Playtest changes</h2>
       <p class="tt-section-lede">Early rules were understandable, but play felt monotonous. We revised interaction and pacing.</p>
       <div class="tt-evidence-layout">
         <figure class="tt-photo"><a href="${assets}/playtest-session.png" target="_blank" rel="noopener" aria-label="Open the four-player playtest photo at full size"><img src="${assets}/playtest-session.webp" alt="Four-player playtest with individual pumpkin basket grids and shared Treat and Trick card decks" width="553" height="413" loading="lazy" decoding="async"></a><figcaption>Playtest session · Separate baskets around shared card decks.</figcaption></figure>
@@ -51,13 +51,13 @@
     <section class="tt-section" id="rules" aria-labelledby="ttRulesTitle">
       <h2 id="ttRulesTitle">Rules v4</h2>
       
-      <details class="tt-rule-details"><summary>View the two-page rules reference <span aria-hidden="true">＋</span></summary><div class="tt-rules-grid">
+      <details class="tt-rule-details"><summary>Rules · 2 pages <span aria-hidden="true">＋</span></summary><div class="tt-rules-grid">
         <figure><a href="${assets}/rules-reference-01.webp" target="_blank" rel="noopener" aria-label="Open rule reference page one"><img src="${assets}/rules-reference-01.webp" alt="Rule reference page one: overview, winning condition, components, Trick Card effects, and setup" width="1600" height="2264" loading="lazy" decoding="async"></a><figcaption>01 · Components, Trick Cards &amp; setup</figcaption></figure>
         <figure><a href="${assets}/rules-reference-02.webp" target="_blank" rel="noopener" aria-label="Open rule reference page two"><img src="${assets}/rules-reference-02.webp" alt="Rule reference page two: drawing, placement, scoring examples, and end conditions" width="1600" height="2264" loading="lazy" decoding="async"></a><figcaption>02 · Turns, scoring &amp; game end</figcaption></figure>
       </div></details>
     </section>
 
-    <section class="tt-section tt-reflection" id="reflection" aria-labelledby="ttReflectionTitle"><div><h2 id="ttReflectionTitle">A browser adaptation</h2></div><div class="tt-prose"><p>I would like to adapt Trick or Treat into a browser game. The current version is a physical tabletop prototype.</p></div></section>
+    <section class="tt-section tt-reflection" id="reflection" aria-labelledby="ttReflectionTitle"><div><h2 id="ttReflectionTitle">Browser version · Planned</h2></div><div class="tt-prose"><p>I would like to adapt Trick or Treat into a browser game. The current version is a physical tabletop prototype.</p></div></section>
     <p class="tt-credits">Game design: Chunyu Ji, Lejie Lin, and Peggy Zhu. AI-assisted artwork, with manual Photoshop corrections for print.</p>
     <div class="tt-bottom-nav"><a class="back" href="projects.html">← Back to Game Design</a><a class="back" href="#overview">Back to top ↑</a></div>`;
 })();

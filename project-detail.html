@@ -103,6 +103,8 @@
   <link rel="stylesheet" href="resources/project-toolsets.css">
   <link rel="stylesheet" href="resources/trust-me-be-happy-case.css">
   <link rel="stylesheet" href="resources/visual-evidence.css">
+  <link rel="stylesheet" href="resources/project-outline.css">
+  <link rel="stylesheet" href="resources/project-presentation.css">
   <!-- <link rel="stylesheet" href="resources/localization.css"> -->
 </head>
 <body>
@@ -118,7 +120,7 @@
     <div class="date" id="date"></div>
     <div class="hero-visual" id="visual"></div>
     <section class="demo-section" id="demoSection" hidden aria-label="Project demo">
-      <p class="demo-label" id="demoLabel">Project demo</p>
+      <p class="demo-label" id="demoLabel">Video</p>
       <video class="demo-video" id="demoVideo" controls preload="metadata" playsinline></video>
       <p class="demo-note" id="demoNote"></p>
     </section>
@@ -527,7 +529,7 @@
         } else {
           demoVideo.src = project.demo;
         }
-        document.getElementById('demoLabel').textContent = project.demoLabel || 'Project demo';
+        document.getElementById('demoLabel').textContent = 'Video';
         document.getElementById('demoNote').textContent = project.demoNote || '';
         demoSection.hidden = false;
       }
@@ -563,6 +565,8 @@
   <script src="resources/garment-steamer-case.js"></script>
   <script src="resources/trust-me-be-happy-case.js"></script>
   <script src="resources/project-toolsets.js"></script>
+  <script src="resources/project-presentation.js"></script>
+  <script src="resources/project-outline.js"></script>
   <script src="resources/project-navigation.js"></script>
   <!-- Chinese translations and language switch retained for later.
   <script src="resources/locale-zh.js"></script>

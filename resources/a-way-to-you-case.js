@@ -55,7 +55,7 @@
             <span class="away-map-pin" style="--pin-x:59.3%;--pin-y:57.7%" aria-hidden="true">B</span>
             <span class="away-map-pin" style="--pin-x:66.7%;--pin-y:38.7%" aria-hidden="true">C</span>
           </a>
-          <figcaption><span>Level layout from the Unity scene.</span><a href="resources/projects/a-way-to-you/map.png" target="_blank" rel="noopener">Open full-size map ↗</a></figcaption>
+          <figcaption>Level layout from the Unity scene.</figcaption>
         </figure>
         <div class="away-map-context">
 
@@ -86,7 +86,7 @@
   if (!demo.hidden) {
     const watch = document.createElement('a');
     watch.href = '#demoSection';
-    watch.textContent = 'Watch gameplay ↗';
+    watch.textContent = 'Video';
     watch.className = 'away-watch';
     main.querySelector('.away-contents').append(watch);
   }

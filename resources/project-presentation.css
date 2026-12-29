@@ -1,0 +1,60 @@
+/* Common reading scale, with case-specific image layouts and component interactions retained. */
+#caseStudy { --project-font:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+#caseStudy :is(p,li,dt,dd,figcaption,summary) { font-family:var(--project-font); }
+#caseStudy .project-body :is(p,li) { font-size:1rem;line-height:1.75; }
+#caseStudy .project-body h2 { font-size:clamp(1.75rem,3.4vw,2.75rem);line-height:1.2;letter-spacing:-.035em; }
+#caseStudy .project-body h3 { font-size:1.125rem;line-height:1.5;letter-spacing:0; }
+#caseStudy .project-body > section:not(.tc-section) { margin-block:0;padding-block:clamp(28px,4vw,48px); }
+#caseStudy .project-body .project-toolset h2 { font:600 .875rem/1.5 var(--project-font);letter-spacing:0;text-transform:none; }
+#caseStudy .project-body .tc-section h2 { font-size:1.25rem; }
+#caseStudy .project-body .tc-section h3 { font-size:.9375rem; }
+#caseStudy figcaption { color:var(--muted);font:400 .875rem/1.6 var(--project-font); }
+#caseStudy :is(.project-featured,.tm-figure,.tt-photo,.visual-evidence-panel,figure[class$="-figure"]) { border-radius:4px; }
+#caseStudy :is(.project-featured,.tm-figure,.tt-photo,.visual-evidence-panel,figure[class$="-figure"]) figcaption { padding:12px 16px; }
+#caseStudy figcaption > :is(strong,span) { display:block; }
+#caseStudy figcaption > strong { color:var(--text);font-weight:600; }
+#caseStudy .project-facts-normalized dt { font:600 .875rem/1.5 var(--project-font);color:var(--muted);letter-spacing:0;text-transform:none; }
+#caseStudy .project-facts-normalized dd { font:.9375rem/1.65 var(--project-font); }
+.project-outline-page .back { font:600 .875rem/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:44px; }
+#caseStudy :is(.tm-play,.project-intro-actions a) { font:600 1rem/1.5 var(--project-font);padding:10px 18px;min-height:46px; }
+#caseStudy .tm-cover img { max-height:440px;object-fit:contain; }
+#caseStudy :is(.dc-demo iframe,.ew-video,.lp-video,.gs-video,.mp-video,.demo-embed) { display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--border);border-radius:4px; }
+#caseStudy.project-refined { padding-top:clamp(28px,4vw,52px); }
+#caseStudy.project-refined > header { margin-bottom:24px; }
+#caseStudy.project-refined .project-intro-copy { min-width:0; }
+#caseStudy.project-refined .project-intro-copy > div { min-width:0; }
+#caseStudy.project-refined > header h1 { font-size:clamp(2.5rem,5.5vw,4.75rem);line-height:1.06;letter-spacing:-.055em;margin:0 0 16px; }
+#caseStudy.project-refined > header p[class$="-lede"] { font-size:1.0625rem;line-height:1.7;max-width:64ch; }
+#caseStudy.project-refined > header p[class$="-tagline"] { font-size:clamp(1.25rem,2.2vw,1.75rem);line-height:1.4;margin:12px 0; }
+#caseStudy.project-refined .project-role-line { font:600 1rem/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--accent);margin:20px 0 12px; }
+#caseStudy.project-refined .project-intro-actions { display:flex;flex-wrap:wrap;gap:12px;margin-top:16px; }
+#caseStudy.project-refined .project-intro-actions a { display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 18px;border:1px solid var(--accent);border-radius:4px;background:var(--accent);color:var(--page);font:600 1rem/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-decoration:none; }
+#caseStudy.project-refined > header.project-intro-layout { display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center; }
+#caseStudy.project-refined > header .project-featured { width:100%;min-width:0;margin:0;align-self:center; }
+#caseStudy.project-refined > header .project-featured img { display:block;width:100%;height:auto;max-height:440px;object-fit:contain; }
+#caseStudy.project-refined > header .em-intro-model img { max-width:279px;margin-inline:auto; }
+#caseStudy.project-refined > header .project-featured figcaption { padding-top:10px;color:var(--muted); }
+#caseStudy.project-refined > header .project-featured figcaption :is(strong,span) { display:block; }
+#caseStudy.project-refined .project-text-opening { display:block;max-width:75ch; }
+#caseStudy.project-refined .away-evidence-grid > figure:only-child { grid-column:1 / -1;max-width:760px;width:100%;margin-inline:auto; }
+#caseStudy.project-refined .project-facts-normalized { margin-block:24px;gap:20px; }
+#caseStudy.project-refined .project-facts-normalized dt { font-size:.875rem;line-height:1.5;letter-spacing:0;text-transform:none; }
+#caseStudy.project-refined .project-facts-normalized dd { font-size:.9375rem;line-height:1.65;margin-top:5px; }
+#caseStudy.project-refined .project-body p { line-height:1.75; }
+#caseStudy.project-refined figcaption { font-size:.875rem;line-height:1.6; }
+#caseStudy.project-refined .project-work-notes { margin-top:24px; }
+#caseStudy.project-refined .project-work-notes > [class$="-contribution"] { margin:0 0 20px; }
+#caseStudy.project-refined .project-toolset { margin:20px 0 0;padding-block:18px;gap:20px 28px; }
+#caseStudy.project-refined .project-toolset h2 { font:600 .875rem/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:0;text-transform:none;margin-bottom:10px; }
+#caseStudy.project-refined .project-toolset li { font-size:.875rem; }
+#caseStudy.project-refined summary { min-height:44px;align-content:center; }
+#caseStudy.project-refined :is(a,button,summary):focus-visible { outline:2px solid var(--accent);outline-offset:4px; }
+.project-skip { position:fixed;left:16px;top:8px;z-index:100;background:var(--page);color:var(--text);padding:12px 16px;border:2px solid var(--accent);transform:translateY(-180%); }
+.project-skip:focus { transform:none; }
+@media(max-width:800px) {
+  #caseStudy.project-refined > header.project-intro-layout { grid-template-columns:1fr;gap:24px; }
+  #caseStudy.project-refined > header .project-featured img { max-height:400px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  #caseStudy.project-refined *,#caseStudy.project-refined *::before,#caseStudy.project-refined *::after { animation:none!important;transition:none!important;scroll-behavior:auto!important; }
+}

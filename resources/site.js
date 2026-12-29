@@ -111,11 +111,11 @@ projectCards.forEach(card => {
     const paragraphs = [...card.querySelectorAll('.project-content > p:not(.date)')];
     paragraphs.forEach((paragraph, index) => paragraph.classList.add(index === (title === 'Shattered Light' ? 1 : 0) ? 'card-summary' : 'card-detail-only'));
     const link = document.createElement('a');
-    link.className = 'project-open-label';
+    link.className = 'project-title-link';
     link.href = `project-detail.html?project=${encodeURIComponent(card.dataset.project)}`;
-    link.textContent = 'Open case study →';
+    link.textContent = title;
     link.setAttribute('aria-label', `Open ${title} project details`);
-    card.querySelector('.project-content').append(link);
+    card.querySelector('h3').replaceChildren(link);
     card.addEventListener('click', event => {
         if (!event.target.closest('a, button')) link.click();
     });

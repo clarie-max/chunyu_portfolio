@@ -87,19 +87,10 @@ body[data-page="home"] .awards-detail li { padding-block:1px; }
 .discipline-launcher button:last-child { border-right:0; }
 .discipline-launcher small { display:block; color:var(--muted); font-size:.64rem; letter-spacing:.1em; margin-bottom:8px; }
 .discipline-launcher strong { font-size:.95rem; }
-.discipline-launcher button>span:last-child { margin-left:auto; color:var(--accent); }
 .discipline-symbol { font-size:2rem; color:var(--accent); display:inline-block; transition:transform .3s; }
 .discipline-launcher button:hover,.discipline-launcher button:focus-visible { background:var(--surface); }
 .discipline-launcher button:hover .discipline-symbol { transform:rotate(-15deg) scale(1.15); }
-#projects { --work-accent:#58758d; transition:background .3s; }
-[data-theme="dark"] #projects { --work-accent:#a4bfd7; }
-#projects[data-discipline="game"] { --work-accent:var(--accent); }
-#projects[data-discipline="interactive"] { --work-accent:#42777a; }
-#projects[data-discipline="hardware"] { --work-accent:#98683d; }
-#projects[data-discipline="service"] { --work-accent:#86657e; }
-[data-theme="dark"] #projects[data-discipline="interactive"] { --work-accent:#8dcacb; }
-[data-theme="dark"] #projects[data-discipline="hardware"] { --work-accent:#deb589; }
-[data-theme="dark"] #projects[data-discipline="service"] { --work-accent:#d3a6cf; }
+#projects { --work-accent:var(--accent); transition:background .3s; }
 .discipline-intro { max-width:1400px; margin:0 auto 30px; display:flex; gap:28px; align-items:flex-start; padding:28px 0; border-top:1px solid var(--border); }
 .discipline-intro>div { flex:1; min-width:0; }
 .discipline-copy { display:grid; }
@@ -128,7 +119,9 @@ body[data-page="projects"] #nav { backdrop-filter:none; background:var(--page); 
 .projects-grid .project-content h3 { font-size:1.5rem; line-height:1.2; margin-bottom:10px; }
 .projects-grid .card-summary { font-size:.95rem; line-height:1.65; min-height:4.95em; }
 .projects-grid .project-content .date { font-size:.75rem; margin-bottom:14px; }
-.projects-grid .project-open-label { display:block; border-top:1px solid var(--border); padding-top:16px; margin-top:20px; color:var(--work-accent); }
+.projects-grid .project-title-link { display:block;min-height:44px;color:inherit;font:inherit;text-decoration:none; }
+.projects-grid .project-title-link:hover { text-decoration:underline;text-underline-offset:4px; }
+.projects-grid .project-title-link:focus-visible { outline:2px solid var(--work-accent);outline-offset:4px; }
 .projects-grid .project-card::before { border:0; background:var(--surface); color:var(--work-accent); font-size:.6rem; }
 .projects-grid .project-tags { gap:6px; }
 .projects-grid .project-tags span { font-size:.65rem; padding:4px 8px; }
@@ -209,7 +202,7 @@ body[data-page="projects"] #nav { backdrop-filter:none; background:var(--page); 
 .projects-grid .level-card .project-content h3 { min-height:0; padding-right:0; margin:0 0 8px; }
 .projects-grid .level-card .project-content .date { margin:0 0 10px; }
 .projects-grid .level-card .card-summary { height:auto; min-height:0; margin:0; }
-.projects-grid .level-card .project-tags { margin:12px 0 16px; }
+.projects-grid .level-card .project-tags { margin:12px 0 0; }
 .projects-grid .level-card .project-content h3::after { content:none; }
 .projects-grid .level-card .project-tags span {
   color:var(--work-accent);
@@ -217,19 +210,6 @@ body[data-page="projects"] #nav { backdrop-filter:none; background:var(--page); 
   border-radius:2px;
   background:color-mix(in srgb,var(--work-accent) 5%,var(--surface));
 }
-.projects-grid .level-card .project-open-label {
-  grid-row:5;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:12px;
-  margin-top:auto;
-  padding-top:12px;
-  font-size:.72rem;
-  line-height:1.4;
-}
-.card-link-arrow { font-size:1.35rem; line-height:1; transition:transform .2s ease; }
-.projects-grid .level-card:is(:hover,:focus-within) .card-link-arrow { transform:translate(3px,-3px); }
 .projects-grid .level-card:focus-within .project-image img { transform:scale(1.025); }
 .projects-grid .level-card:hover .project-image img { transform:scale(1.025); }
 .card-corner { position:absolute; right:0; bottom:0; width:28px; height:28px; pointer-events:none; }

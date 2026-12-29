@@ -1,0 +1,31 @@
+/* One compact directory for project pages, using each project's own colors. */
+.project-outline-page { --project-bar-height:78px;--project-outline-height:60px; }
+.project-outline-page .topbar { z-index:30;background:var(--page);backdrop-filter:none; }
+.project-outline-page .topbar .back { min-height:44px;line-height:1.4; }
+.project-outline-page .theme-toggle { width:44px;height:44px;flex-shrink:0; }
+#caseStudy .project-reader { min-width:0;margin-top:24px; }
+#caseStudy .project-body { min-width:0;display:flow-root; }
+#caseStudy .project-body>:first-child { margin-top:0; }
+#caseStudy nav.project-outline {
+  position:sticky;top:var(--project-bar-height);z-index:20;display:flex;flex-direction:row;
+  align-items:center;flex-wrap:nowrap;gap:4px 16px;max-width:100%;min-width:0;
+  padding:4px;margin:0 0 20px;border:0;border-block:1px solid var(--border);
+  background:var(--page);overflow-x:auto;scrollbar-width:thin;
+}
+#caseStudy nav.project-outline a {
+  display:flex;flex:0 0 auto;align-items:center;justify-content:center;min-height:44px;
+  padding:8px 6px;margin:0;border:0;border-bottom:2px solid transparent;border-radius:0;
+  color:var(--muted);background:transparent;text-decoration:none;white-space:nowrap;
+  font:600 .875rem/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:0;
+}
+#caseStudy nav.project-outline a:hover { color:var(--text); }
+#caseStudy nav.project-outline a[aria-current="location"] { color:var(--accent);border-bottom-color:var(--accent); }
+#caseStudy nav.project-outline a:focus-visible { outline:2px solid var(--accent);outline-offset:-2px; }
+#caseStudy .project-outline-target { scroll-margin-top:calc(var(--project-bar-height) + var(--project-outline-height) + 24px); }
+@media(max-height:500px) { #caseStudy nav.project-outline { position:static; } }
+@media(min-width:1200px) and (min-height:560px) {
+  #caseStudy .project-reader { display:grid;grid-template-columns:144px minmax(0,1fr);gap:clamp(24px,2.2vw,32px);align-items:start; }
+  #caseStudy nav.project-outline { flex-direction:column;align-items:stretch;gap:2px;top:calc(var(--project-bar-height) + 24px);max-height:calc(100svh - var(--project-bar-height) - 48px);padding:0;margin:16px 0 0;border-block:0;border-left:1px solid var(--border);background:transparent;overflow-x:hidden;overflow-y:auto; }
+  #caseStudy nav.project-outline a { flex:0 0 auto;justify-content:flex-start;padding:10px;margin:0;border-bottom:0;border-left:2px solid transparent;white-space:normal;overflow-wrap:anywhere; }
+  #caseStudy nav.project-outline a[aria-current="location"] { border-left-color:var(--accent); }
+}

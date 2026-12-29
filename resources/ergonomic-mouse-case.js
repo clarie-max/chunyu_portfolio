@@ -24,7 +24,7 @@
       <p class="em-note"><strong>From data to geometry.</strong> Finger widths informed button proportions. Palm thickness and resting posture guided support while leaving clearance instead of fitting the shell tightly to every contour.</p>
     </section>
 
-    <section class="em-section" id="form-studies" aria-labelledby="emFormsTitle"><h2 id="emFormsTitle">Compare five forms.<br>Develop the second.</h2>
+    <section class="em-section" id="form-studies" aria-labelledby="emFormsTitle"><h2 id="emFormsTitle">Five forms, one direction</h2>
       ${image('clay-form-studies','Five scanned clay mouse forms labeled one through five',1083,256,'Five clay studies · Scanned forms reproduced from the report.')}
       <ol class="em-process"><li><h3>Make</h3><p>Build five clay models from the research and dimensional references, then scan their shapes.</p></li><li><h3>Evaluate</h3><p>Ask participants to simulate mouse use and describe comfort on a five-level scale.</p></li><li><h3>Refine</h3><p>Feedback favored forms 1–3. Follow-up discussion led the team to develop form 2 into the digital design.</p></li></ol>
     </section>
