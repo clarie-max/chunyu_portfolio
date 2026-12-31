@@ -44,10 +44,11 @@ body[data-page="home"] .about-content {
   column-gap:clamp(32px,5vw,64px);row-gap:48px;align-items:start;
 }
 body[data-page="home"] .about-image { width:100%;max-width:320px;margin:0;justify-self:start; }
+body[data-page="home"] .about-image::after { content:none; }
 body[data-page="home"] .about-image .image-wrapper { width:100%;aspect-ratio:3/4; }
 body[data-page="home"] .about-text { min-width:0;width:100%; }
 body[data-page="home"] .about-text h3 { font-size:clamp(28px,2.8vw,40px);line-height:1.2;letter-spacing:-.035em;margin:0 0 24px; }
-body[data-page="home"] .about-text>p { max-width:none;font-size:1rem;line-height:1.75;margin:0 0 20px;text-align:justify;text-align-last:start;hyphens:auto; }
+body[data-page="home"] .about-text>p { max-width:100ch;font-size:1rem;line-height:1.75;margin:0 0 12px;text-align:justify;text-align-last:start;hyphens:auto; }
 body[data-page="home"] .skills { margin-top:28px;gap:6px;justify-content:space-between; }
 body[data-page="home"] .skills::after { content:"";flex:auto; }
 body[data-page="home"] .skill-tag { padding:4px 10px;font-size:.8125rem;line-height:1.5; }
@@ -57,7 +58,7 @@ body[data-page="home"] .about-text .publication-meta { display:block;font-size:.
 body[data-page="home"] .publication-meta::before { content:none; }
 body[data-page="home"] .about-stats { grid-column:1 / -1;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px; }
 body[data-page="home"] .stat-item { display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:128px;padding:24px 20px; }
-body[data-page="home"] .stat-item h3 { font-size:2.5rem;line-height:1.1; }
+body[data-page="home"] .stat-item h3 { font-size:calc(2.5rem - 8px);line-height:1.1; }
 body[data-page="home"] .stat-item>p { margin:8px 0 0;font-size:.9375rem;line-height:1.5; }
 body[data-page="home"] .page-turner { max-width:var(--home-width);margin-inline:auto;padding-block:28px;gap:20px; }
 body[data-page="home"] :is(.hero-actions a,.discipline-launcher button):focus-visible { outline:2px solid var(--accent);outline-offset:4px; }
